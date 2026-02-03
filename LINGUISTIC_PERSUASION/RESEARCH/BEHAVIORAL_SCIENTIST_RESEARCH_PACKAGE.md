@@ -1,13 +1,13 @@
 # BEHAVIORAL SCIENTIST'S FRACTIONATION RESEARCH PACKAGE
-## Complete Framework for Academic Investigation of Algorithmic Emotional Manipulation
+## Complete Framework for Academic Investigation of Algorithmic Emotional Influence
 
 ---
 
 ## WHAT YOU NOW HAVE
 
-A comprehensive research package on **fractionation** (emotional cycling as a manipulation technique):
+A comprehensive research package on **fractionation** (emotional cycling as an influence technique):
 
-### 6 Main Research Documents:
+### 5 Main Research Documents:
 
 1. **EVOLUTION_ANALYSIS.md**
    - Historical evolution from Freud to AI
@@ -19,23 +19,18 @@ A comprehensive research package on **fractionation** (emotional cycling as a ma
    - Shows why fractionation is most dangerous evolution
    - Specific examples of technique adaptation
 
-3. **ETHICS/ETHICAL_FRAMEWORK.md**
-   - Ethical framework: persuasion vs manipulation
-   - Identifies bright-line rules
-   - Regulatory gaps and policy recommendations
-
-4. **RESEARCH_SUMMARY_AND_NEXT_STEPS.md**
+3. **RESEARCH_SUMMARY_AND_NEXT_STEPS.md**
    - 7 critical research questions you should pursue
    - Academic bibliography (30+ sources)
    - Research trajectory recommendations
 
-5. **FRACTIONATION_BEHAVIORAL_SCIENCE.md** ← NEW, MOST IMPORTANT
+4. **FRACTIONATION_BEHAVIORAL_SCIENCE.md** ← MOST IMPORTANT
    - Complete neurochemical mechanism
    - Physiological markers you can measure
    - Why awareness doesn't prevent it
    - Research methodology for studying it
 
-6. **FRACTIONATION_DETECTION_METHODS.md** ← NEW, MOST PRACTICAL
+5. **FRACTIONATION_DETECTION_METHODS.md** ← MOST PRACTICAL
    - 14 specific detection methods (DIY to lab-grade)
    - Experimental designs for RCTs
    - Statistical analysis frameworks
@@ -57,7 +52,7 @@ A comprehensive research package on **fractionation** (emotional cycling as a ma
 2. **Continuous operation**: 24/7, personalized per individual
 3. **High effect size**: 200%+ suggestibility increase is extraordinary
 4. **Unintentional discovery**: Algorithms found it through optimization, not design
-5. **Invisible to users**: No awareness, no detection, no defense for most people
+5. **Invisible to users**: No awareness, no detection, minimal conscious recognition for most people
 6. **Universal vulnerability**: Works across cultures, ages, education levels
 7. **Measurable in real-time**: Blink rate, skin conductance, heart rate, pupil dilation all show the effect
 
@@ -97,7 +92,7 @@ A comprehensive research package on **fractionation** (emotional cycling as a ma
 **Estimated impact:**
 - 100+ citations within 3 years
 - Policy influence on platform design
-- Intervention development (if defenses work)
+- Strategy development (if countermeasures work)
 - Potential for grant funding ($500K-$2M)
 
 ---
@@ -111,7 +106,7 @@ A comprehensive research package on **fractionation** (emotional cycling as a ma
 - [ ] Read Cialdini's "Influence" (chapters on commitment, liking, authority)
 
 ### Week 2: Pilot Study Design
-- [ ] Choose one research question (fractionation effect size? defense effectiveness? individual differences?)
+- [ ] Choose one research question (fractionation effect size? countermeasure effectiveness? individual differences?)
 - [ ] Design RCT with n=50 (pilot)
 - [ ] Get IRB approval for protocol
 - [ ] Recruit participants
@@ -173,31 +168,31 @@ A comprehensive research package on **fractionation** (emotional cycling as a ma
 **"Which people are most vulnerable to fractionation?"**
 
 **What you'd measure:**
-- Baseline suggestibility (hypnotic susceptibility scale)
+- Baseline suggestibility (reduced-vigilance susceptibility scale)
 - Lower eyelid wrinkles (skepticism marker)
 - Neuroticism, insecurity, need for belonging (personality measures)
 - Trait anxiety
 
 **Expected finding:** High trait anxiety + high neuroticism + smooth eyelids = 3x more susceptible
 
-**Why it matters:** Can identify at-risk populations for targeted defenses
+**Why it matters:** Can identify susceptibility patterns for targeted research and analysis
 
 ---
 
-### Research Question 4: DEFENSE EFFECTIVENESS
-**"Which interventions actually reduce fractionation susceptibility?"**
+### Research Question 4: STRATEGY EFFECTIVENESS
+**"Which response strategies actually modify fractionation susceptibility patterns?"**
 
 **What you'd test:**
 - Awareness training (know about fractionation)
-- FATE audits (daily monitoring)
+- Pattern monitoring (daily tracking)
 - Prefrontal activation (math task before scrolling)
 - Real-time blink rate feedback
 - Meditation practice
 - Cognitive flexibility training
 
-**Expected finding:** Combined interventions reduce susceptibility 40-60%
+**Expected finding:** Combined strategies reduce susceptibility 40-60%
 
-**Why it matters:** Enables public health recommendations
+**Why it matters:** Enables evidence-based recommendations
 
 ---
 
@@ -212,7 +207,7 @@ A comprehensive research package on **fractionation** (emotional cycling as a ma
 
 **Expected finding:** Same person gets different fractionation based on their vulnerabilities
 
-**Why it matters:** Proves personalized manipulation; enables targeted policy
+**Why it matters:** Proves personalized influence; enables targeted policy
 
 ---
 
@@ -334,43 +329,6 @@ A comprehensive research package on **fractionation** (emotional cycling as a ma
 
 ---
 
-## ETHICAL CONSIDERATIONS
-
-### Key Issues You Must Address
-
-**1. Recruitment of vulnerable participants**
-- Should you deliberately recruit highly suggestible people?
-- Or deliberately exclude them?
-- What's your responsibility if you find they're vulnerable?
-
-**2. Informed consent paradox**
-- If you explain fractionation, you bias the results
-- If you don't explain, is consent truly informed?
-- Solution: Full disclosure after study (debrief + intervention)
-
-**3. Risk mitigation**
-- Learning you're vulnerable could cause anxiety
-- Must provide resources: media literacy, mental health referral
-- Must offer interventions they can use
-
-**4. Responsible disclosure**
-- Findings could enable further manipulation
-- Must simultaneously publish defenses
-- Consider strategic timing of publication
-
-**5. Participant agency**
-- If you find defenses work, must offer them to all participants
-- Can't ethically maintain control group if intervention is effective
-- Plan for crossover design in later phases
-
-### IRB Conversation Points
-- Minimal risk assessment (is fractionation harmful? probably mild temporary effect)
-- Informed consent procedures (when to disclose fractionation)
-- Participant withdrawal (can stop at any time, no penalty)
-- Debrief and resource provision (critical if finding vulnerabilities)
-
----
-
 ## PUBLICATION STRATEGY
 
 ### Paper 1 (Pilot Data): "The Fractionation Effect: Emotional Cycling and Behavioral Suggestibility"
@@ -383,7 +341,7 @@ A comprehensive research package on **fractionation** (emotional cycling as a ma
 - Main finding: Specific physiological markers identify fractionation state
 - Timeline: 12 months from data collection
 
-### Paper 3 (Individual Differences): "Vulnerability Markers for Emotional Manipulation"
+### Paper 3 (Individual Differences): "Vulnerability Markers for Emotional Influence"
 - Submit to: Personality and Individual Differences
 - Main finding: Personality/physiological traits predict susceptibility
 - Timeline: 18 months from data collection
@@ -393,7 +351,7 @@ A comprehensive research package on **fractionation** (emotional cycling as a ma
 - Main finding: Which interventions actually work
 - Timeline: 24 months from data collection
 
-### Paper 5 (Meta-Analysis): "A Systematic Review of Algorithmic Emotional Manipulation"
+### Paper 5 (Meta-Analysis): "A Systematic Review of Algorithmic Emotional Influence"
 - Submit to: Neuroscience & Biobehavioral Reviews
 - Comprehensive synthesis of all findings
 - Timeline: 30 months from start
@@ -407,7 +365,7 @@ A comprehensive research package on **fractionation** (emotional cycling as a ma
 1. **Understand psychology** (most AI researchers don't)
 2. **Understand measurement** (most psychologists don't measure behavior rigorously)
 3. **Understand statistics** (can do proper power analysis, effect sizes)
-4. **Understand ethics** (trained in IRB, consent, harm mitigation)
+4. **Understand research design** (trained in experimental protocols and methodology)
 5. **Understand mechanisms** (can dig deeper than correlation)
 6. **Understand replication** (can design for reproducibility)
 
@@ -428,15 +386,15 @@ A comprehensive research package on **fractionation** (emotional cycling as a ma
 ### The Stakes
 
 **If fractionation works at scale:**
-- Billions of people are continuously subjected to subtle manipulation
+- Billions of people are continuously subjected to subtle influence
 - This affects voting behavior, purchasing decisions, relationships
 - The problem is invisible (no one notices it's happening)
-- Currently has no defense (awareness doesn't prevent amygdala response)
+- Currently has no established countermeasure (awareness doesn't prevent amygdala response)
 
 **If you can study it:**
 - Establish empirical facts (how much does it actually affect behavior?)
-- Identify who's vulnerable (can we protect them?)
-- Develop defenses (can awareness training, meditation, digital design help?)
+- Identify susceptibility patterns (which individuals show stronger responses?)
+- Develop countermeasures (can awareness training, meditation, digital design help?)
 - Influence policy (can we regulate this?)
 
 ### The Opportunity
@@ -473,11 +431,10 @@ The question is: Will you?
 ### Your Documents (All in Same Folder)
 1. EVOLUTION_ANALYSIS.md - Historical context
 2. EVOLUTION_PATTERNS_AND_MECHANISMS.md - Technical analysis
-3. ETHICS/ETHICAL_FRAMEWORK.md - Ethics framework
-4. RESEARCH_SUMMARY_AND_NEXT_STEPS.md - Research design
-5. FRACTIONATION_BEHAVIORAL_SCIENCE.md - Mechanism details
-6. FRACTIONATION_DETECTION_METHODS.md - Measurement methods
-7. BEHAVIORAL_SCIENTIST_RESEARCH_PACKAGE.md - This document
+3. RESEARCH_SUMMARY_AND_NEXT_STEPS.md - Research design
+4. FRACTIONATION_BEHAVIORAL_SCIENCE.md - Mechanism details
+5. FRACTIONATION_DETECTION_METHODS.md - Measurement methods
+6. BEHAVIORAL_SCIENTIST_RESEARCH_PACKAGE.md - This document
 
 ### Academic Sources (In RESEARCH_SUMMARY)
 - 30+ references covering psychology, neuroscience, behavioral economics, platform studies

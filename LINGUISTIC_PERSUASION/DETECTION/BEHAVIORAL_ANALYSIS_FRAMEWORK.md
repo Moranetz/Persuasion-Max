@@ -71,8 +71,8 @@ Three categories classify techniques by operational constraints, not morality. T
 **Definition:** Techniques in this class operate under population-targeting constraints.
 
 **Incompatible Operations (produce invalid deployments):**
-- Addictive product marketing to documented addiction-susceptible populations
-- Predatory financial products targeted to populations in active financial distress
+- Compulsive-use product marketing to documented susceptible populations
+- Intensive financial products targeted to populations in active financial distress
 - Radicalization content algorithmically accelerated to psychologically fragile populations
 - Engagement-optimization mechanics applied to minors (<18)
 - Urgency-based messaging deployed during identified crisis states
@@ -123,7 +123,7 @@ All mechanisms listed below operate within constraint classes or are unclassifie
 - Position reversal requires public humiliation + loss of group status
 - Identity persistence stronger than fact-based reasoning; public commitment → behavioral lock-in
 
-**Implementation requirement:** Not compatible with Class 🟡 if coercing populations in crisis states
+**Implementation requirement:** Not compatible with Class 🟡 if directing populations in crisis states
 
 ---
 
@@ -272,7 +272,7 @@ All mechanisms listed below operate within constraint classes or are unclassifie
 - Can identify and target specific psychological vulnerabilities
 - Subject unaware of psychological profiling
 
-**Implementation requirement:** Cannot target problem gambling susceptibility in gambling contexts, addiction susceptibility in addiction contexts, etc.
+**Implementation requirement:** Cannot target problem gambling susceptibility in gambling contexts, compulsive use susceptibility in related contexts, etc.
 
 ---
 
@@ -389,7 +389,7 @@ These are deployments where constraints make techniques invalid. Listed for refe
 
 ### 🟡 CLASS 3 INCOMPATIBILITIES: Population Targeting Violations
 
-- Addictive product marketing to addiction-susceptible populations
+- Compulsive-use product marketing to susceptible populations
 - Financial products targeting financial distress populations
 - Radicalization content acceleration to fragile populations
 - Engagement optimization targeting minors
@@ -432,7 +432,7 @@ Removing or oversimplifying specifications destroys analytical credibility and u
 | Default choice architecture | Moderate | Population | Partial | 50-90% |
 | Demographic targeting | Moderate | Group | Partial | 30-50% |
 | Identity misrepresentation | Low | Population | Hidden | Variable |
-| Deceptive credentials | Low | Population | Hidden | 65%+ |
+| Non-transparent credentials | Low | Population | Hidden | 65%+ |
 | Hidden commercial intent | Low | Population | Hidden | Variable |
 | Algorithmic filtering | Low | Individual | Hidden | 70-85% |
 | Behavioral commitment lock-in | Low | Individual | Hidden | 65-90% |
@@ -493,7 +493,7 @@ Removing or oversimplifying specifications destroys analytical credibility and u
 
 - **Illusory truth effect** (NOT just "familiarity")
 - **Cognitive dissonance resolution** (NOT just "consistency")
-- **Neurochemical entrainment at 90-110 BPM** (NOT generalized "emotional manipulation")
+- **Neurochemical entrainment at 90-110 BPM** (NOT generalized "emotional influence")
 - **Fractionation cycles** (NOT just "emotional content")
 - **3-5 exposure threshold** for illusory truth (specific & measurable)
 
@@ -530,7 +530,7 @@ Removing or oversimplifying specifications destroys analytical credibility and u
 - Can algorithmic systems create emergent effects not present with individual techniques?
 
 ### Reversibility and Recovery
-- To what extent can behavior changes be reversed after manipulation exposure?
+- To what extent can behavior changes be reversed after influence technique exposure?
 - What factors affect return to baseline behaviors?
 - Can awareness of technique mechanism affect subsequent susceptibility?
 

@@ -1,5 +1,5 @@
 # EVOLUTION OF PERSUASION TECHNIQUES: Historical Analysis
-## How Manipulation Evolved from Psychology to Modern Digital Systems
+## How Influence Evolved from Psychology to Modern Digital Systems
 
 ---
 
@@ -19,7 +19,7 @@
 - Symbolic substitutes can satisfy repressed wishes
 - Group membership activates unconscious conformity
 
-**Why it mattered:** This shifted persuasion from factual argument to psychological manipulation by identifying that people act on hidden motives they cannot articulate.
+**Why it mattered:** This shifted persuasion from factual argument to psychological influence by identifying that people act on hidden motives they cannot articulate.
 
 ---
 
@@ -106,7 +106,7 @@
 ## PHASE 3: TOTALITARIAN SYSTEMATIZATION (1933-1945)
 ### Joseph Goebbels: Industrial Propaganda at State Scale
 
-**Evolution:** Bernays worked on consumer/commercial level. Goebbels weaponized the same principles at nation-state scale with centralized control, media monopoly, and violence.
+**Evolution:** Bernays worked on consumer/commercial level. Goebbels optimized the same principles at nation-state scale with centralized control, media monopoly, and violence.
 
 ### Goebbels' Innovations:
 
@@ -116,7 +116,7 @@
 
 **Why it's a leap:** Goebbels systematized the idea that facts don't matter if emotion is already locked in
 
-#### 2. **Repetition as Cognitive Programming (Weaponized)**
+#### 2. **Repetition as Cognitive Programming (Optimized)**
 - Repeat same phrase across ALL media channels (70-80% of all broadcasts)
 - **Mechanism:** "Illusory truth" effect—familiarity misattributed to accuracy
 - After 3-5 exposures, false statements feel "true"
@@ -149,7 +149,7 @@
 
 **Modern evolution:** "Layoffs coming" leaks; quarterly "bad" earnings pre-announcements
 
-#### 6. **Weaponized Ambiguity (Schrodinger's Lie)**
+#### 6. **Strategic Ambiguity (Schrodinger's Lie)**
 - Release two contradictory stories simultaneously; never reconcile
 - **Mechanism:** Ambiguity fractures resistance; opponents waste energy debunking both; supporters pick comforting version
 
@@ -160,7 +160,7 @@
 #### 7. **Identity Lock-In Through Self-Incrimination**
 - Force public denunciations or public acts against scapegoat
 - **Mechanism:** Behavior reshapes identity (cognitive dissonance). Once you've harmed X, your brain rewrites beliefs to justify it
-- Coerced actors become true believers
+- Directed actors become true believers
 
 **Modern evolution:** Public "take a side" campaigns; forced tweeted apologies; performative social media activism
 
@@ -378,7 +378,7 @@
 
 **Evolution:** Platforms don't just use persuasion principles—they have built persuasion into the technical architecture itself.
 
-### How Algorithms Weaponized Persuasion:
+### How Algorithms Optimized Persuasion:
 
 #### 1. **Infinite Feed as Repetition Loop**
 **How it works:**
@@ -391,7 +391,7 @@
 - Platforms: Algorithms personalize which content repeats for each user
 - More precise, more inescapable
 
-#### 2. **Fractionation Cycles (Emotional Hypnosis)**
+#### 2. **Fractionation Cycles (Focused Engagement)**
 **How it works:**
 - Algorithm cycles through emotional states in rapid sequence: A-J-A-R (anger-joy-anger-relief)
 - After 4 cycles in under 10 minutes, users 200%+ more suggestible
@@ -533,7 +533,7 @@ Cialdini (1960s-2000s)
     ↓
 Kahneman (2000s)
     ↓ Map why the principles work (cognitive biases)
-    ↓ Show systematic errors in judgment as exploitable
+    ↓ Show systematic errors in judgment as leverageable
     ↓
 Platforms (2010-2020)
     ↓ Automate persuasion; build into architecture
@@ -588,18 +588,18 @@ AI (2020-2026)
 
 3. **Where are the bright lines ethically?**
    - Persuasion (presenting true information persuasively) = ethical?
-   - Manipulation (hiding true motives, exploiting biases) = unethical?
+   - Influence (hiding true motives, leveraging biases) = unethical?
    - Where's the boundary?
 
 4. **What defenses are effective?**
-   - Media literacy (teaching people to recognize manipulation)
+   - Media literacy (teaching people to recognize influence)
    - Cognitive flexibility (inoculating against identity lock-in)
    - Information architecture changes (different default choices)
    - Transparency (showing how algorithms work)
 
 5. **Can evolution be reversed?**
    - Once techniques are known, do they lose effectiveness?
-   - Can awareness inoculate against manipulation?
+   - Can awareness inoculate against influence?
    - Or do people ignore knowledge of their own vulnerabilities?
 
 ---

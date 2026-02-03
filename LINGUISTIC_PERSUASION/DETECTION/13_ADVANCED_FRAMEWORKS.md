@@ -1,4 +1,4 @@
-# ADVANCED MANIPULATION FRAMEWORKS
+# ADVANCED INFLUENCE FRAMEWORKS
 ## Cognitive Load, Decision Fatigue, Inoculation, Media & Environmental Priming
 **Extracted from Compilation.txt | Final Comprehensive Detection | Production-Grade Analysis**
 
@@ -8,14 +8,14 @@
 
 After comprehensive review, Compilation.txt contains 4 major framework categories not yet captured:
 
-1. **Cognitive State Influence strategy** (Cognitive Load, Decision Fatigue, System 1/2 hijacking)
+1. **Cognitive State Influence** (Cognitive Load, Decision Fatigue, System 1/2 hijacking)
 2. **Inoculation Theory** (Preempting objections)
-3. **Environmental & Temporal Priming** (Location, timing, context influence strategy)
+3. **Environmental & Temporal Priming** (Location, timing, context influence)
 4. **Advanced Architectures** (Fee structures, authority infiltration, manufactured reality)
 
 ---
 
-## 1. COGNITIVE STATE MANIPULATION
+## 1. COGNITIVE STATE INFLUENCE
 
 ### Cognitive Load Management
 
@@ -23,7 +23,7 @@ After comprehensive review, Compilation.txt contains 4 major framework categorie
 
 ```python
 class CognitiveLoadDetector:
-    """Detect COGNITIVE LOAD MANIPULATION"""
+    """Detect COGNITIVE LOAD INFLUENCE"""
 
     COMPLEXITY_SIGNALS = [
         "Complex", "Intricate", "Technical", "Multi-layered",
@@ -96,7 +96,7 @@ class CognitiveLoadDetector:
 
 ```python
 class DecisionFatigueDetector:
-    """Detect DECISION FATIGUE EXPLOITATION"""
+    """Detect DECISION FATIGUE APPLICATION"""
 
     DECISION_MULTIPLICATION = [
         "Choose from", "Select which", "Pick your", "Decide between",
@@ -151,7 +151,7 @@ class DecisionFatigueDetector:
                 signals.append(f"Fatigue positioning: {signal}")
 
         return {
-            "framework": "DECISION_FATIGUE_EXPLOITATION",
+            "framework": "DECISION_FATIGUE_INTENSITY",
             "decision_fatigue_score": min(score, 100),
             "estimated_decisions_required": decision_count,
             "leverageing_fatigue_positioning": fatigue_positioning,
@@ -420,7 +420,7 @@ class AuthorityInfiltrationDetector:
             "infiltration_score": min(score, 100),
             "red_flags": red_flags,
             "severity": "CRITICAL" if score > 50 else "HIGH" if score > 25 else "MODERATE",
-            "description": "Systematic compromise of authority figures to manipulate public perception"
+            "description": "Systematic compromise of authority figures to influence public perception"
         }
 
 # RESEARCH: Authority infiltration tactics

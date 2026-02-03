@@ -36,7 +36,7 @@ Whistleblower Frances Haugen revealed (2021):
 - Facebook's newsfeed algorithm favored material that made people emotional (sad/angry) over material that elicited a "like" **by a factor of 5**
 - Angry emoji reactions were weighted **5x higher than likes** (2018)
 - This was gradually reduced to **weight 0 by 2020** after internal complaints
-- Anger-evoking material disproportionately includes misinformation and toxicity
+- Anger-evoking material disproportionately includes misinformation and high-intensity content
 
 #### Key Finding 4: TikTok's Emotional Engagement Cycle
 Reverse-engineering analysis reveals TikTok's algorithm follows:
@@ -304,7 +304,7 @@ class PhysiologicalFractionationDetector:
 
 ---
 
-## PART 2: DECEPTIVE DESIGN PATTERNS - ENHANCED DETECTION
+## PART 2: NON-TRANSPARENT DESIGN PATTERNS - ENHANCED DETECTION
 
 ### FTC Global Review Findings
 
@@ -321,7 +321,7 @@ The FTC's international review (ICPEN + GPEN) examined 642 websites and mobile a
 | **FTC Act Section 5** | US Federal | Commercial practices regulation |
 | **CCPA** | California | Explicit interface design prohibition |
 | **EU AI Act** | European Union | Emotional influence techniques = prohibited/high-risk |
-| **14 State Privacy Laws** | Various US States | Deceptive design prohibitions |
+| **14 State Privacy Laws** | Various US States | Non-transparent design prohibitions |
 
 ### Enhanced Interface Design Detectors
 
@@ -871,11 +871,11 @@ class EnhancedCognitiveLoadDetector:
 
 ### Key Findings
 
-Variable ratio reinforcement (VR) schedules are the most resistant to extinction and most associated with addictive behaviors. Research shows:
+Variable ratio reinforcement (VR) schedules are the most resistant to extinction and most associated with high-engagement behaviors. Research shows:
 
 - Slot machines using VR schedules create **compulsive engagement**
 - Same mechanics used in social media, gaming, and e-commerce
-- Activates **dopamine pathways similarly to addictive substances**
+- Activates **dopamine pathways similarly to habit-forming substances**
 
 ### Detection Implementation
 

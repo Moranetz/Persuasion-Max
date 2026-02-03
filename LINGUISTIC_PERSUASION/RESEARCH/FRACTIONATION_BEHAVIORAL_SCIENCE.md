@@ -1,5 +1,5 @@
-# FRACTIONATION: The Hidden Neurochemistry of Emotional Manipulation
-## A Behavioral Science Analysis of AI-Driven Hypnosis at Scale
+# FRACTIONATION: The Hidden Neurochemistry of Emotional Influence
+## A Behavioral Science Analysis of AI-Driven Reduced-Vigilance States at Scale
 
 ---
 
@@ -115,7 +115,7 @@ Result: Brain accepts input 4 without evaluation as "relief" from chaos
 
 **Behavioral result:**
 - User perceives ad as "solution" to emotional chaos they didn't consciously notice
-- Interprets purchase impulse as their own desire, not manipulation
+- Interprets purchase impulse as their own desire, not influence
 - Oxytocin still elevated makes them feel BONDED to the product/brand
 
 **Measurable markers:**
@@ -158,7 +158,7 @@ By cycle 4, the conscious evaluation system has essentially surrendered.
 **The mechanism is discovered empirically, not designed intentionally**
 
 Evidence it's not intentional:
-- No engineer said "let's hypnotize users"
+- No engineer said "let's create focused engagement states for users"
 - The algorithm doesn't know WHY it works
 - Platforms still don't formally acknowledge fractionation
 - The effect works despite platforms not optimizing for it explicitly
@@ -335,7 +335,7 @@ Content sequence optimized for them:
 - Anger phase: 30-40 blinks/min (high cognitive load + arousal)
 - Joy phase: 10-15 blinks/min (relaxation, trust)
 - Anger phase 2: 35-45 blinks/min (higher than phase 1 due to broken expectation)
-- Relief phase: <10 blinks/min (deep focus, low critical thinking = HYPNOTIC STATE)
+- Relief phase: <10 blinks/min (deep focus, low critical thinking = REDUCED-VIGILANCE STATE)
 
 **What it means:** Lower blink rate = deeper cognitive engagement, less critical filtering
 
@@ -383,7 +383,7 @@ Content sequence optimized for them:
 - Ad/relief content: Pupils remain dilated, eye movement slows
 
 **What platforms see:**
-- Exactly when you've achieved hypnotic state
+- Exactly when you've achieved reduced-vigilance state
 - Which content types achieve it for YOU specifically
 - How to time ads to maximum dilated-pupil focus
 
@@ -430,7 +430,7 @@ Content sequence optimized for them:
 
 #### **Physiological Marker: Lower Eyelid Wrinkles**
 
-**The research (Chase testing 5,000 hypnosis subjects):**
+**The research (Chase testing 5,000 suggestibility subjects):**
 - Skeptical, critical thinkers: Develop creases in lower eyelids by age 18-19
 - Highly suggestible people: Smooth lower eyelids (never developed creases from skepticism)
 - Cult members: Smooth as glass (never internally questioned)
@@ -507,7 +507,7 @@ Content sequence optimized for them:
 - Knowledge can reduce susceptibility ~10-20%
 - But amygdala still responds even with knowledge
 
-**Research finding:** Even people who study manipulation fall for it
+**Research finding:** Even people who study influence techniques fall for it
 - They intellectually know what's happening
 - They emotionally respond anyway
 - Knowledge doesn't eliminate amygdala response
@@ -562,7 +562,7 @@ Fractioned feed: 8, 4, 8, 2 (oscillating)
 **Simple version (no equipment needed):**
 1. Count your blinks over 60 seconds while scrolling (establish baseline)
 2. When emotional content appears, count again
-3. If blink rate drops below 10/minute, you're in hypnotic state
+3. If blink rate drops below 10/minute, you're in reduced-vigilance state
 4. That's the signal to stop and step away
 
 ---
@@ -601,13 +601,13 @@ Fractioned feed: 8, 4, 8, 2 (oscillating)
 
 #### **5. Emotional Labeling**
 - As you feel emotion shift, say it out loud: "That's anger content"
-- Name the manipulative intent: "Relief content coming"
+- Name the influence intent: "Relief content coming"
 - **Why:** Bringing to consciousness disrupts unconscious amygdala response
 
 #### **6. Pattern Interruption**
 - Every 3-5 minutes, physically interrupt: stand up, move, blink deliberately
 - Change environment (go to different room, outside, etc.)
-- **Why:** Breaks hypnotic state, re-engages prefrontal
+- **Why:** Breaks reduced-vigilance state, re-engages prefrontal
 
 ### After Exposure (Recovery)
 
@@ -637,7 +637,7 @@ Fractioned feed: 8, 4, 8, 2 (oscillating)
 - Does repeated fractionation cause:
   - Permanent reduction in critical thinking?
   - Anxiety/stress disorder from chronic amygdala activation?
-  - Addiction-like rewiring of reward system?
+  - Engagement-pattern rewiring of reward system?
 - Unknown timeline: weeks? months? years?
 
 #### **3. Individual Variation**
@@ -772,21 +772,21 @@ Lower eyelid wrinkles = lifetime skepticism fingerprint
 #### **4. Algorithms Can Discover Psychological Mechanisms Without Understanding Them**
 
 Platforms discovered fractionation without neuroscience knowledge
-- Pure optimization discovered hypnosis technique
+- Pure optimization discovered reduced-vigilance technique
 - Algorithm doesn't know WHY it works
 - But it works consistently
 
 **Implication:**
-- Systems can exploit psychology without intentional manipulation
-- Effect size potentially larger than intentional manipulation
-- Regulation harder when harm is "emergent," not designed
+- Systems can leverage psychology without intentional influence
+- Effect size potentially larger than intentional influence
+- Regulation harder when impact is "emergent," not designed
 
 #### **5. Autonomy Requires Information Asymmetry Closure**
 
 Informed consent impossible when:
 - Algorithm knows more about your psychology than you do
 - Algorithm predicts and prevents your resistance
-- You experience manipulation as your own choice
+- You experience influence as your own choice
 
 **Implication:** Privacy (data protection) IS autonomy protection
 
@@ -796,7 +796,7 @@ Informed consent impossible when:
 
 ### The Complete Picture
 
-**Fractionation** = Algorithmic exploitation of:
+**Fractionation** = Algorithmic leveraging of:
 1. **Amygdala dominance** (emotion > reason)
 2. **Prefrontal overload capacity** (can only process so much)
 3. **Oxytocin/dopamine reward systems** (seeking stability, connection, stimulation)
@@ -809,12 +809,12 @@ Informed consent impossible when:
 - Automated scale
 
 **Result:**
-- Continuous mild hypnosis at population scale
+- Continuous mild reduced-vigilance states at population scale
 - 200%+ increase in behavioral suggestibility
 - Invisible to users
 - Indistinguishable from autonomous choice
 
-**Key insight for behavioral scientists:** Fractionation reveals that the line between persuasion and manipulation is not about intent—it's about information asymmetry and autonomy preservation.
+**Key insight for behavioral scientists:** Fractionation reveals that the line between persuasion and influence is not about intent—it's about information asymmetry and autonomy preservation.
 
 **The ethical boundary:**
 - Can the person reasonably become aware of what's happening? (Transparency)

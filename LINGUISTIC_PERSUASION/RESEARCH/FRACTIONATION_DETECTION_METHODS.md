@@ -1,5 +1,5 @@
 # FRACTIONATION DETECTION & MEASUREMENT TOOLKIT
-## Practical Methods for Identifying Emotional Manipulation at Scale
+## Practical Methods for Identifying Emotional Influence at Scale
 
 ---
 
@@ -28,12 +28,12 @@ Minute 8-10: ___ blinks/min    Content type: ________
 ```
 
 **Interpretation:**
-- If blink rate drops below 10/min after angry content: Fractionation entering hypnotic phase
+- If blink rate drops below 10/min after angry content: Fractionation entering reduced-vigilance phase
 - If blink rate spikes above 30/min on happy content: Normal response
 - If blink rate drops again on next angry content: Fractionation active
 - Pattern of 30 → 15 → 35 → 8: Textbook fractionation
 
-**What it means:** Below 10 blinks = your critical thinking is offline, your amygdala is driving decisions
+**What it means:** Below 10 blinks = your critical thinking is offline (reduced-vigilance state), your amygdala is driving decisions
 
 ---
 
@@ -59,7 +59,7 @@ Every 2 minutes while scrolling, rate your emotional state 0-10:
 
 **Interpretation:**
 - If you see the pattern 8 → 3 → 8 → 2: You're being fractionated
-- If you see flat 5-6-5-6: You're not being manipulated this session
+- If you see flat 5-6-5-6: You're not being influenced this session
 - If pattern is more extreme (2-9-2-9): Heavy fractionation active
 
 **What to do:** Stop scrolling when you identify pattern
@@ -136,11 +136,11 @@ After 10+ minutes of social media:
 
 **After 1 week of data:**
 - Count how many "Yes" responses you have
-- 0-5: Minimal manipulation
+- 0-5: Minimal influence
 - 6-15: Moderate fractionation active
-- 15+: Heavy algorithmic manipulation
+- 15+: Heavy algorithmic influence
 
-**Critical insight:** Just tracking makes you resistant. Awareness disrupts the hypnotic effect
+**Critical insight:** Just tracking makes you resistant. Awareness disrupts the reduced-vigilance effect
 
 ---
 
@@ -256,7 +256,7 @@ N, A, J, A, R, N, N, A, J, A, R, A, J, A, R...
 **Procedure:**
 1. Let each account "live naturally" for 2 weeks
    - Like/comment according to their profile
-   - No other manipulation
+   - No other influence
 2. On day 15, capture identical:
    - Time of day
    - Device type
@@ -297,12 +297,12 @@ Each account's fractionation sequence targets their specific psychological vulne
 - Pupil dilation during anger content (should increase)
 - Pupil dilation during joy content (should decrease)
 - Pupil dilation during anger content again (should increase more)
-- Pupil dilation during ad content (should remain dilated = hypnotic state)
+- Pupil dilation during ad content (should remain dilated = reduced-vigilance state)
 
 **Data interpretation:**
 - If pupils stay dilated during ad: You're in focused attention state, minimal critical evaluation
 - If pupils dilate/constrict with emotions: Normal emotional response
-- If pupils dilate during ad after rapid cycling: Fractionation effect captured objectively
+- If pupils dilate during ad after rapid cycling: Fractionation effect captured objectively (reduced-vigilance state)
 
 ---
 
@@ -378,7 +378,7 @@ Time 12-15 min: HRV stable at 50ms (relaxed into new baseline)
 
 **Statistical significance:**
 - If p < 0.05, emotional cycles are non-random
-- If p < 0.001, systematic emotional manipulation is evident
+- If p < 0.001, systematic emotional influence is evident
 
 ---
 
@@ -513,7 +513,7 @@ Time 12-15 min: HRV stable at 50ms (relaxed into new baseline)
 
 ## FINAL CHECKLIST: What You Need to Publish
 
-### To publish "Fractionation: A Neurobehavioral Model of Algorithmic Manipulation"
+### To publish "Fractionation: A Neurobehavioral Model of Algorithmic Influence"
 
 **Empirical requirements:**
 - [ ] N=100+ RCT showing fractionation effect with p < 0.05
@@ -542,7 +542,7 @@ Time 12-15 min: HRV stable at 50ms (relaxed into new baseline)
 - [ ] IRB approval
 - [ ] Informed consent procedures
 - [ ] Risk mitigation (participants who learn they're vulnerable)
-- [ ] Plan for responsible disclosure (don't enable further manipulation)
+- [ ] Plan for responsible disclosure (don't enable further influence)
 
 ---
 

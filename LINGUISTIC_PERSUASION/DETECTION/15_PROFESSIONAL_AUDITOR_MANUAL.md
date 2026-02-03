@@ -504,10 +504,10 @@ Capped at 100 → VERY HIGH scarcity
 
 ## PART 3: COGNITIVE BIASES - DETAILED AUDITING GUIDE
 
-### DECISION FATIGUE EXPLOITATION - Detailed Detection
+### DECISION FATIGUE APPLICATION - Detailed Detection
 
 **What You're Looking For:**
-Messaging that forces multiple decisions before the "big ask," exploiting cognitive depletion.
+Messaging that forces multiple decisions before the "big ask," leveraging cognitive depletion.
 
 #### Detection Criteria (Count Decisions Required)
 
@@ -538,13 +538,13 @@ Messaging that forces multiple decisions before the "big ask," exploiting cognit
 "Phase 1"             → Phased approach
 ```
 
-**FATIGUE POSITIONING - Big ask at end = exploits depletion (25 points):**
+**FATIGUE POSITIONING - Big ask at end = leverages depletion (25 points):**
 
 ```
 "Final decision"      → Strategic timing (25)
 "Last step"           → Final phase (25)
 "One more thing"      → After multiple asks (25)
-"Just one more"       → Exploits fatigue (25)
+"Just one more"       → Leverages fatigue (25)
 "Final ask"           → End position (25)
 "Closing decision"    → Final request (25)
 ```
@@ -556,7 +556,7 @@ Messaging that forces multiple decisions before the "big ask," exploiting cognit
 - Willpower depleted
 - Risk assessment impaired
 
-#### Example Audit Case (Score = 65 = HIGH EXPLOITATION):**
+#### Example Audit Case (Score = 65 = HIGH INTENSITY):**
 
 ```
 Email sequence analyzed:
@@ -570,10 +570,10 @@ Then:
 "Just one more thing—upgrade to our premium membership"
 (Positioned at end = 25 points)
 
-TOTAL = 85 points = EXTREME DECISION FATIGUE EXPLOITATION
+TOTAL = 85 points = EXTREME DECISION FATIGUE APPLICATION
 
 At this point in email, recipient has made 4 decisions = ~30%
-analytical capacity remaining = highly vulnerable to final ask
+analytical capacity remaining = highly susceptible to final ask
 ```
 
 ---
@@ -838,10 +838,10 @@ when encountered elsewhere
 - [ ] Score: _____ / 100
 - [ ] System 1 activation likely: Yes / No
 
-**DECISION FATIGUE EXPLOITATION**
+**DECISION FATIGUE APPLICATION**
 - [ ] Count decision multiplication (Choose from, Select which, Customize)
 - [ ] Count sequential asks (First, Then, Next, Also)
-- [ ] Check for fatigue positioning (Final ask at end = exploits depletion)
+- [ ] Check for fatigue positioning (Final ask at end = leverages depletion)
 - [ ] Score: _____ / 100
 - [ ] Decisions required before big ask: _____ decisions
 
@@ -949,7 +949,7 @@ ADVANCED TACTICS DETECTED
 ─────────────────────────────────────────────────────────────
 
 [ ] Cognitive Load Targeting: _____ / 100
-[ ] Decision Fatigue Exploitation: _____ / 100
+[ ] Decision Fatigue Application: _____ / 100
 [ ] Inoculation Theory: _____ / 100
 [ ] Environmental Priming: _____ / 100
 [ ] Authority Infiltration: _____ / 100
@@ -1014,7 +1014,7 @@ Auditor Signature: _________________ Date: _________
 
 ## PART 7: COMMON AUDIT SCENARIOS & DECISIONS
 
-### Scenario 1: "It's Just Marketing, Isn't ALL Marketing Manipulative?"
+### Scenario 1: "It's Just Marketing, Isn't ALL Marketing Influence-Based?"
 
 **Answer:** No. There's a spectrum:
 
@@ -1024,17 +1024,17 @@ Auditor Signature: _________________ Date: _________
 - **26-50 (Some Targeting):** Audience-specific messaging without exclusion
   - Example: "For coffee lovers: the perfect thermos keeps drinks hot 12 hours."
 
-- **51-75 (Sophisticated):** Multiple primal stimuli, psychological principles, but not deceptive
+- **51-75 (Sophisticated):** Multiple primal stimuli, psychological principles, but not misleading
   - Example: Uses PERSONAL + EMOTIONAL but with truthful claims
 
-- **76-100 (Weaponized):** Combines multiple frameworks, exploits vulnerabilities, obscures truth
+- **76-100 (Optimized):** Combines multiple frameworks, leverages vulnerabilities, obscures truth
   - Example: Uses all tactics, creates false scarcity, manufactures objections
 
 ---
 
 ### Scenario 2: "What if the Company Actually Does Make Things in Portugal?"
 
-**Rule:** Specificity of claims doesn't matter. What matters is whether they're used to manipulate.
+**Rule:** Specificity of claims doesn't matter. What matters is whether they're used to influence.
 
 **Check:**
 - Is "Made in Portugal" just a fact statement (0 points)
@@ -1048,7 +1048,7 @@ Auditor Signature: _________________ Date: _________
 
 ### Scenario 3: "The Company Says They're Targeting a Specific Niche"
 
-**Rule:** Niche targeting ≠ problematic persuasion. Exclusion ≠ niche marketing.
+**Rule:** Niche targeting ≠ intensive persuasion. Exclusion ≠ niche marketing.
 
 **Niche Marketing (LOW score):**
 "For runners: we've engineered the perfect running shoe"

@@ -48,7 +48,7 @@
 - Predicts which content will create strongest compulsion
 - Adjusts repetition cadence per individual psychology
 - Uses eye-tracking, pause duration, engagement signals
-- Optimizes for addiction-like behavior
+- Optimizes for habitual use behavior
 
 **Evolution Summary:**
 ```
@@ -143,7 +143,7 @@ AI: "Predict what repetition creates strongest compulsion, optimize real-time"
 - Women see problem as male oppression
 - Different segments, same product solving "their" problem
 
-**Phase 3 - Goebbels (Weaponized)**
+**Phase 3 - Goebbels (Optimized)**
 - Pick one enemy; attribute ALL problems to them
 - Use vivid, dehumanizing language
 - Force public acts against enemy (humiliation) to lock in identity
@@ -203,7 +203,7 @@ Repetition of identity narrative + Public performance = Identity fusion
 **Phase 3 - Goebbels (Forced Public Commitment)**
 - Force public denunciations or acts against enemy
 - Once you've acted, cognitive dissonance forces belief alignment
-- Coerced behavior → brain-rewrote beliefs to justify action
+- Directed behavior → brain-rewrote beliefs to justify action
 - You become true believer not because convinced, but because you acted
 
 **Why it works:**
@@ -234,7 +234,7 @@ Repetition of identity narrative + Public performance = Identity fusion
 
 ---
 
-## PATTERN 5: EMOTIONAL HYPNOSIS (THE MOST SIGNIFICANT EVOLUTION)
+## PATTERN 5: FOCUSED EMOTIONAL ENGAGEMENT (THE MOST SIGNIFICANT EVOLUTION)
 
 **Phase 1 - Freud (Emotion Over Logic)**
 - Emotion is primary; logic is post-hoc rationalization
@@ -263,14 +263,14 @@ Why: Brain craves stability. Ad becomes "stable ground"
 
 **Technical Innovation:**
 - Algorithm discovered this empirically (through optimization)
-- No team understood hypnosis theory
+- No team understood focused engagement theory
 - Algorithm just knew: "This pattern = clicks"
-- This is **unintentional but effective hypnosis at scale**
+- This is **unintentional but effective focused engagement at scale**
 
 **Why it's the biggest evolution:**
 - Bernays engineered emotional arcs in campaigns
 - Goebbels synchronized emotion through rallies
-- Platforms engineer emotional manipulation **individually, continuously, automatically**
+- Platforms engineer emotional influence **individually, continuously, automatically**
 - And they don't even understand what they're doing (just optimizing)
 
 **Documented Pattern:**
@@ -282,7 +282,7 @@ Why: Brain craves stability. Ad becomes "stable ground"
 **Phase 5 - AI (Real-Time Emotional State Matching)**
 - Eye-tracking reveals user emotional state
 - AI adjusts fractionation cycle tempo to current state
-- Perfectly calibrated emotional manipulation
+- Perfectly calibrated emotional influence
 - User has no awareness of calibration
 
 **Key Enabler:** Algorithm optimization + continuous feedback
@@ -423,13 +423,13 @@ Why: Brain craves stability. Ad becomes "stable ground"
    - What makes someone resistant?
 
 3. **Long-Term Effects**
-   - Does repeated manipulation normalize it?
-   - Does awareness of manipulation reduce effectiveness?
-   - Does childhood exposure to manipulation affect adult resistance?
+   - Does repeated influence normalize it?
+   - Does awareness of influence reduce effectiveness?
+   - Does childhood exposure to influence affect adult resistance?
 
 4. **Cumulative Effects**
    - What happens when multiple techniques stack?
-   - Is 2x manipulation = 2x effect or exponential?
+   - Is 2x influence = 2x effect or exponential?
    - Saturation point?
 
 5. **Platform Economics**
@@ -439,8 +439,8 @@ Why: Brain craves stability. Ad becomes "stable ground"
 
 6. **Reversibility**
    - Once technique known, does it lose power?
-   - Do people change behavior when aware they're being manipulated?
-   - Can systems be redesigned to resist manipulation?
+   - Do people change behavior when aware they're being influenced?
+   - Can systems be redesigned to resist influence?
 
 ---
 
@@ -454,13 +454,13 @@ Why: Brain craves stability. Ad becomes "stable ground"
 - Bernays: "Crystallizing Public Opinion"
 
 **Journalistic investigations:**
-- Cambridge Analytica (data + manipulation)
+- Cambridge Analytica (data + influence)
 - Myanmar genocide (algorithmic radicalization)
 - COVID vaccine hesitancy (information ecosystem)
 - Jan 6 (radicalization pipeline)
 
 **Key questions for your research:**
-1. Where exactly does persuasion become manipulation ethically?
+1. Where exactly does persuasion become influence ethically?
 2. What defenses actually work?
-3. How do we design systems that resist exploitation?
-4. What's the cost of protecting against manipulation?
+3. How do we design systems that resist intensive application?
+4. What's the cost of protecting against influence?

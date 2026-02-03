@@ -64,30 +64,16 @@ This research package contains **7 comprehensive documents** analyzing persuasio
 2. **Authority creation** - From fake experts to deepfake synthetic authority
 3. **Scapegoating** - From imposed enemy to algorithmic enemy selection
 4. **Identity lock-in** - From product branding to tribal belonging hostage
-5. **Emotional hypnosis** - **THE MOST SIGNIFICANT EVOLUTION** (algorithmic fractionation cycles)
+5. **Emotional influence** - **THE MOST SIGNIFICANT EVOLUTION** (algorithmic fractionation cycles)
 6. **Bypassing critical thinking** - From cognitive overload to default architecture
 7. **Information isolation** - From monopoly to algorithmic bubbles
 8. **Behavioral prediction** - From sunk costs to predictive intervention
 
-**Key insight:** Emotional hypnosis (emotion cycling that reduces critical thinking 200%+) is the least-recognized but most dangerous evolution
+**Key insight:** Emotional influence (emotion cycling that reduces critical thinking 200%+) is the least-recognized but most significant evolution
 
 ---
 
-### 3. ETHICS/ETHICAL_FRAMEWORK.md
-**What:** Ethical framework distinguishing persuasion from manipulation
-**Covers:** Three bright-line rules; tier 1-3 ethical spectrum; audit checklists
-**Best for:** Understanding where to draw ethical lines
-
-**Structure:**
-- **Rule 1:** No false claims about product function
-- **Rule 2:** No obstruction of exit
-- **Rule 3:** No targeting crisis states
-
-**Key insight:** Regulatory frameworks haven't kept up with technique evolution
-
----
-
-### 4. RESEARCH_SUMMARY_AND_NEXT_STEPS.md
+### 3. RESEARCH_SUMMARY_AND_NEXT_STEPS.md
 **What:** Academic overview with research questions & next steps
 **Covers:** Critical gaps in knowledge; methodology recommendations; sources
 **Length:** ~4,000 words
@@ -99,14 +85,13 @@ This research package contains **7 comprehensive documents** analyzing persuasio
 - Academic sources to engage with (comprehensive bibliography)
 - Gaps in current understanding
 - Recommended 5-phase research trajectory
-- How to frame research ethically
 - Your next steps
 
 **Key insight:** Effectiveness of techniques is largely unmeasured; we know they work but not how much
 
 ---
 
-### 5. EVOLUTION_ANALYSIS.md + RESEARCH_SUMMARY_AND_NEXT_STEPS.md (Combined)
+### 4. EVOLUTION_ANALYSIS.md + RESEARCH_SUMMARY_AND_NEXT_STEPS.md (Combined)
 **This document:** Quick reference index
 
 ---
@@ -137,12 +122,12 @@ CIALDINI (1960s-2000s)
 KAHNEMAN (2000s)
     ↓ "Map why the principles work"
     ✓ Cognitive biases as systematic errors
-    ✓ Exploitable gaps in human judgment
+    ✓ Leverageable gaps in human judgment
 
 PLATFORMS (2010-2020)
     ↓ "Automate persuasion into technical architecture"
     ✓ Infinite scroll = compulsion repetition
-    ✓ Algorithmic feed = custom manipulation per user
+    ✓ Algorithmic feed = custom influence per user
     ✓ Fractionation cycles = emotional hypnosis at scale
     ✓ Isolation = different realities per person
 
@@ -188,26 +173,11 @@ AI (2020-2026)
 
 1. **Effectiveness unknown** - Techniques work, but effect size unclear
 2. **Individual susceptibility unmapped** - Who's vulnerable to what?
-3. **Inoculation unclear** - Does awareness prevent manipulation?
+3. **Inoculation unclear** - Does awareness prevent influence?
 4. **Algorithm audit needed** - Which techniques are platforms actually using?
 5. **Harm causation murky** - YouTube radicalization, but how much is algorithm?
-6. **Defenses untested** - What actually prevents manipulation?
+6. **Defenses untested** - What actually prevents influence?
 7. **Cross-cultural variation unstudied** - Do techniques work globally?
-
----
-
-## Ethical Red Lines (What You Shouldn't Do)
-
-❌ **Fake authority/credentials** (deepfakes, fabricated experts)
-❌ **Hidden commercial intent** (advertorial disguised as journalism)
-❌ **Deceptive identity** (paid posters posing as organic users)
-❌ **Algorithmic isolation** (removing counter-narratives)
-❌ **Forced behavioral commitment** (coercing into public positions)
-❌ **Cognitive overload** (disabling conscious decision-making)
-❌ **Vulnerable population targeting** (children, addicts, mentally ill)
-❌ **Identity lock-in** (making belief change impossible without shame)
-❌ **Radicalization engineering** (deliberately pushing toward extremism)
-❌ **Emotional hypnosis** (fractionation cycles disabling critical thinking)
 
 ---
 
@@ -217,23 +187,19 @@ AI (2020-2026)
 1. Read EVOLUTION_ANALYSIS.md (understand historical context)
 2. Read EVOLUTION_PATTERNS_AND_MECHANISMS.md (understand specific escalations)
 3. Read RESEARCH_SUMMARY_AND_NEXT_STEPS.md (identify your research question)
-4. Use ETHICS/ETHICAL_FRAMEWORK.md as reference
 
 ### If you're designing platforms:
-1. Read EVOLUTION_PATTERNS_AND_MECHANISMS.md (understand how your algorithm might manipulate)
+1. Read EVOLUTION_PATTERNS_AND_MECHANISMS.md (understand how your algorithm might influence)
 2. Check RESEARCH_SUMMARY_AND_NEXT_STEPS.md for audit recommendations
-3. Use ETHICS/ETHICAL_FRAMEWORK.md to identify what to remove
 
 ### If you're writing policy:
 1. Read EVOLUTION_ANALYSIS.md (understand what you're regulating)
-2. Use ETHICS/ETHICAL_FRAMEWORK.md (establish bright lines)
-3. Reference RESEARCH_SUMMARY_AND_NEXT_STEPS.md (understand what's measured vs. assumed)
+2. Reference RESEARCH_SUMMARY_AND_NEXT_STEPS.md (understand what's measured vs. assumed)
 
 ### If you're teaching/educating:
 1. Use EVOLUTION_ANALYSIS.md for historical context
 2. Use EVOLUTION_PATTERNS_AND_MECHANISMS.md for specific examples
-3. Use ETHICS/ETHICAL_FRAMEWORK.md for ethical framework
-4. Use RESEARCH_SUMMARY_AND_NEXT_STEPS.md for awareness/inoculation
+3. Use RESEARCH_SUMMARY_AND_NEXT_STEPS.md for awareness/inoculation
 
 ---
 
@@ -292,7 +258,7 @@ This analysis synthesized:
 These documents should enable you to:
 - [ ] Understand the historical evolution
 - [ ] Identify specific mechanisms of persuasion
-- [ ] Recognize ethical red lines
+- [ ] Recognize intensity thresholds
 - [ ] Design your own research
 - [ ] Engage with academic literature
 - [ ] Inform policy or design decisions

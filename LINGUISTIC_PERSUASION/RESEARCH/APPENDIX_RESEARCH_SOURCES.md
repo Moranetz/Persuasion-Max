@@ -33,7 +33,7 @@ This appendix provides the academic and regulatory sources underlying the detect
 
 4. **Springer (2024)** - "Do Cialdini's Persuasion Principles Still Influence Trust and Risk-Taking When Social Engineering is Knowingly Possible?"
    - https://link.springer.com/chapter/10.1007/978-3-031-59465-6_17
-   - Key finding: Study of 642 UK and Arab participants; Social Proof and Authority most influential; effects persist even when manipulation is knowingly possible
+   - Key finding: Study of 642 UK and Arab participants; Social Proof and Authority most influential; effects persist even when influence is knowingly possible
 
 5. **arXiv (2024)** - "The Dark Patterns of Personalized Persuasion in Large Language Models"
    - https://arxiv.org/html/2411.06008v2
@@ -49,13 +49,13 @@ This appendix provides the academic and regulatory sources underlying the detect
    - https://www.cambridge.org/core/journals/knowledge-engineering-review/article/recent-stateoftheart-of-fake-review-detection-a-comprehensive-review/F02E8339C43A62BA63EBD54A1608F785
    - Key finding: BERT-based classification achieves 91% accuracy; Graph Neural Networks effective for reviewer network analysis
 
-### Behavioral Addiction
+### Behavioral Engagement
 
 8. **ScienceDirect (2023)** - "Engineered highs: Reward variability and frequency as potential prerequisites of behavioural addiction"
    - https://www.sciencedirect.com/science/article/pii/S0306460323000217
-   - Key finding: Variable ratio reinforcement schedules create compulsive engagement; activates dopamine pathways similarly to addictive substances
+   - Key finding: Variable ratio reinforcement schedules create compulsive engagement; activates dopamine pathways similarly to high-engagement substances
 
-### Deceptive Design (Dark Patterns)
+### Interface Design Patterns
 
 9. **ACM CHI (2024)** - "Staying at the Roach Motel: Cross-Country Analysis of Manipulative Subscription and Cancellation Flows"
    - https://dl.acm.org/doi/10.1145/3613904.3642881

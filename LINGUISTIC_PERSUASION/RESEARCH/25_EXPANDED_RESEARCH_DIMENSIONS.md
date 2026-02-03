@@ -6,7 +6,7 @@
 
 ## OVERVIEW
 
-This document addresses research dimensions beyond algorithmic manipulation:
+This document addresses research dimensions beyond algorithmic influence:
 
 1. **Combination Effects** - How multiple persuasion techniques interact
 2. **Diminishing Returns** - Saturation, fatigue, and effectiveness decay
@@ -158,7 +158,7 @@ class SaturationDetector:
         "optimal_min": 5,           # Minimum for familiarity
         "optimal_max": 7,           # Maximum before fatigue
         "saturation_onset": 10,     # Where diminishing returns begin
-        "counterproductive": 15,    # Where exposure becomes harmful
+        "counterproductive": 15,    # Where exposure becomes high-impact
     }
 
     # Signs of oversaturation in messaging
@@ -408,7 +408,7 @@ class IndividualDifferenceProfiler:
 #### Prebunking Applications
 - Prevention is better than cure: prebunking > debunking
 - "Bad News" game and similar interventions improve misinformation detection
-- Technique-based inoculations (exposing manipulation tactics) are effective across cultures
+- Technique-based inoculations (exposing influence tactics) are effective across cultures
 
 **Source:** [Prebunking interventions based on inoculation theory | Harvard Misinformation Review](https://misinforeview.hks.harvard.edu/article/global-vaccination-badnews/)
 
@@ -961,7 +961,7 @@ class PersistenceAnalyzer:
 | **Cultural × Digital** | Theoretical frameworks exist | Cross-platform cultural analysis |
 | **Resistance training efficacy** | Inoculation works | Long-term retention of resistance |
 | **Sleeper effect in digital** | Classic studies in mass media | Social media specific patterns |
-| **Depletion × Dark patterns** | Separate literature streams | Combined exploitation analysis |
+| **Depletion × Design patterns** | Separate literature streams | Combined intensity analysis |
 
 ### Recommended Research Directions
 
@@ -988,7 +988,7 @@ class PersistenceAnalyzer:
 5. **Resistance Intervention Efficacy**
    - Test prebunking durability over time
    - Compare intervention modalities (game, video, text)
-   - Measure transfer of resistance across manipulation types
+   - Measure transfer of resistance across influence types
 
 ---
 
@@ -1031,4 +1031,4 @@ class PersistenceAnalyzer:
 
 **Document Version:** 2025.1
 **Last Updated:** February 2025
-**Research Coverage:** Expanded dimensions beyond algorithmic manipulation
+**Research Coverage:** Expanded dimensions beyond algorithmic influence

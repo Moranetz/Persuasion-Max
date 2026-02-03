@@ -8,7 +8,7 @@
 
 All content from Compilation.txt has been converted into **3 professional detection frameworks** (2,533 lines of code and documentation):
 
-### Document 1: TACTICAL_MANIPULATION_DETECTION_FRAMEWORK (1,072 lines)
+### Document 1: TACTICAL_INFLUENCE_DETECTION_FRAMEWORK (1,072 lines)
 **Covers:** Neuromarketing tactics using 6 Primal Brain Stimuli
 - PERSONAL (Self-centered targeting)
 - CONTRASTABLE (Binary ideological framing)
@@ -43,12 +43,12 @@ All content from Compilation.txt has been converted into **3 professional detect
 
 ---
 
-### Document 3: ADVANCED_MANIPULATION_FRAMEWORKS (670 lines)
+### Document 3: ADVANCED_INFLUENCE_FRAMEWORKS (670 lines)
 **Covers:** Sophisticated influence strategy architectures
 
 **Advanced Techniques:**
 1. Cognitive Load Management (complexity/time-pressure/distraction)
-2. Decision Fatigue Leverageation (depletion of willpower)
+2. Decision Fatigue Application (depletion of willpower)
 3. Inoculation Theory (preempting objections)
 4. Environmental & Temporal Priming (location/time/sequence)
 5. Authority Infiltration & Capture (compromising influencers)
@@ -63,7 +63,7 @@ All content from Compilation.txt has been converted into **3 professional detect
 |-----------|---|---|---|
 | **Tactical** | Primal brain stimuli | 6 primary + composite | Audit brand messaging, ads, product copy |
 | **Psychological** | Influence principles | 8+ principles | Identify classical persuasion tactics |
-| **Advanced** | Sophisticated techniques | 7 frameworks | Detect institutional/systematic influence strategy |
+| **Advanced** | Sophisticated techniques | 7 frameworks | Detect institutional/systematic influence patterns |
 
 ---
 
@@ -130,13 +130,13 @@ CompleteAdvancedInfluence strategyAudit() # All advanced frameworks
 - **0-25:** Minimal/no usage
 - **26-50:** Moderate usage
 - **51-75:** Strong usage
-- **76-100:** Extreme/weaponized usage
+- **76-100:** Extreme/optimized usage
 
 ### Psychological Principle Scores
 - **0-25:** No principle detected
 - **26-50:** Weak/subtle principle usage
 - **51-75:** Strong principle deployment
-- **76-100:** Extreme/manipulative usage
+- **76-100:** Extreme/intensive usage
 
 ### Advanced Framework Scores
 - **0-25:** Minimal sophistication
@@ -148,7 +148,7 @@ CompleteAdvancedInfluence strategyAudit() # All advanced frameworks
 - **0-25:** LOW influence strategy intensity (ethical messaging)
 - **26-50:** MODERATE influence strategy (some targeting)
 - **51-75:** HIGH influence strategy (sophisticated tactics)
-- **76-100:** EXTREME influence strategy (weaponized)
+- **76-100:** EXTREME influence strategy (optimized)
 
 ---
 

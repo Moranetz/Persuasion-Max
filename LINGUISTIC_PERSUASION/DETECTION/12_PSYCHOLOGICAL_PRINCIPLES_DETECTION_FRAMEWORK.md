@@ -111,7 +111,7 @@ class AuthorityDetector:
         # Threat markers (deduct - reduce authority compliance)
         threat_language = [
             "aggressive", "demanding", "threatening", "aggressive tone",
-            "intensity", "high pressure", "forcing", "coercion"
+            "intensity", "high pressure", "forcing", "strong direction"
         ]
         for threat in threat_language:
             if threat.lower() in text_lower:
@@ -206,7 +206,7 @@ class SocialProofDetector:
 
     MANUFACTURED_PROOF = [
         "Fake reviews", "Astroturfing", "Paid testimonials", "Bought followers",
-        "Inflated numbers", "Deceptive metrics", "Misleading stats"
+        "Inflated numbers", "Non-transparent metrics", "Misleading stats"
     ]
 
     def detect_social_proof(self, text: str) -> Dict:

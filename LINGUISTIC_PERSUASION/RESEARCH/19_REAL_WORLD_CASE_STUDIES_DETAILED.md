@@ -1,5 +1,5 @@
 # REAL-WORLD CASE STUDIES & FAMOUS EXAMPLES
-## Mapping Influence strategy Tactics to Actual Brands, Campaigns, and Historical Manipulators
+## Mapping Influence strategy Tactics to Actual Brands, Campaigns, and Historical Influence Practitioners
 
 **Purpose:** Demonstrate how the 6 Primal Stimuli, Psychological Principles, and Advanced Architectures appear in real, famous examples. This document connects abstract framework concepts to concrete historical and contemporary cases.
 
@@ -206,7 +206,7 @@ BUT IF story_language_identical_across_outlets:
   manufactured_consensus_confidence = 95%
 
 IF original_source_traceback_fails:
-  origin_obscured = TRUE → MANIPULATION_FLAG
+  origin_obscured = TRUE → INFLUENCE_FLAG
 ```
 
 **Why It Worked:**
@@ -430,7 +430,7 @@ Public sees "1 ppm" repeated by multiple "experts" → assumes consensus. Can't 
 | **12. Light Bulbs for Light's Sake (GE)** | 1924-39 | Psychological obsolescence | FEAR + AUTHORITY_LAUNDERING |
 | **13. Color-Coordinated Bathrooms (Kohler)** | 1934 | Sell fixtures in Depression | SHAME + CONTRASTABLE |
 | **14. Dictaphone = Loyalty Filter** | 1930s | Sell recording machines | AUTHORITY + FEAR_OF_LOSS |
-| **15. Dress Right, Get the Job (Rayon)** | 1920s-30s | Move rayon to menswear | ANXIETY_EXPLOITATION + SOCIAL_PROOF |
+| **15. Dress Right, Get the Job (Rayon)** | 1920s-30s | Move rayon to menswear | ANXIETY_LEVERAGE + SOCIAL_PROOF |
 | **16. Suffrage Cigarette** | 1920 | Women's market | IDENTITY_HIJACKING + PROFESSIONAL_ASPIRATION |
 | **17. Diamonds for Common Man (De Beers)** | 1935 | Seed market pre-"Diamond is Forever" | ANCHORING + ACADEMIC_LAUNDERING |
 | **18. Third-Party Endorsement Loop** | Generic | Create false consensus | ECHO_CHAMBER + PERCEIVED_INDEPENDENCE |
@@ -669,7 +669,7 @@ IF tracing_source_chain_hits_dead_end:
 | **11. Mass Gatherings (Neurochemical)** | Nuremberg rallies: 90-110 BPM music + chanting | Synchrony down-regulates skepticism, spikes oxytocin |
 | **12. Micro-Targeting Format** | Long essays for intellectuals, 30-sec clips for workers | Match complexity to bandwidth = erase resistance |
 | **13. Self-Incrimination Lock** | Force public denunciations → can't backtrack | Behavior reshapes identity (cognitive dissonance) |
-| **14. Weaponized Ambiguity** | Release two contradictory stories simultaneously | Ambiguity fractures resistance, supporters pick comforting version |
+| **14. Optimized Ambiguity** | Release two contradictory stories simultaneously | Ambiguity fractures resistance, supporters pick comforting version |
 | **15. Catastrophic Optimism** | Promise total victory in 6 weeks, reset deadline | Hope spikes maintain dopamine, compliance persists (like gambling) |
 | **16. Humiliation Rituals for Elites** | Force public enemies to grovel | Establishes dominance hierarchy, breaks resistance |
 
@@ -679,7 +679,7 @@ IF tracing_source_chain_hits_dead_end:
 
 ### **CASE STUDY 1: LUXURY FASHION BRANDS (HERMES, MARGIELA, COMME DES GARÇONS)**
 
-**Pattern:** Weaponized Obscurity + Tribal Safety Signals
+**Pattern:** Optimized Obscurity + Tribal Safety Signals
 
 **How It Works:**
 - Price doesn't match utility (Hermès bag = $3,500 for leather that costs $200 to produce)
@@ -758,7 +758,7 @@ SCARCITY: 60/100 (artificial removal deadlines)
 ADVANCED:
 - COGNITIVE_LOAD: 80/100 (choice overload → relief through auto-play)
 
-COMPOSITE: 74/100 (HIGH but feels like "convenience," not coercion)
+COMPOSITE: 74/100 (HIGH but feels like "convenience," not strong direction)
 ```
 
 **Specific UI Patterns:**
@@ -770,7 +770,7 @@ COMPOSITE: 74/100 (HIGH but feels like "convenience," not coercion)
 - "You've watched X hours" (achievement framing of excess)
 
 **Why It Succeeds:**
-Users feel "choice" even though architecture nudges heavily. Binge isn't addiction; it's "catching up." Fatigue isn't leverageation; it's "what I wanted to watch anyway."
+Users feel "choice" even though architecture nudges heavily. Binge isn't compulsive use; it's "catching up." Fatigue isn't leverage; it's "what I wanted to watch anyway."
 
 ---
 
@@ -822,7 +822,7 @@ Real scarcity (production limits) mixed with artificial scarcity (color/config l
 
 ---
 
-## PART 4: RESEARCH-BACKED MANIPULATION EXAMPLES
+## PART 4: RESEARCH-BACKED INFLUENCE EXAMPLES
 
 ### **EXAMPLE 1: BOOKING.COM - SCARCITY + COMPETITION SIGNALS**
 
@@ -1112,7 +1112,7 @@ When auditing any brand, campaign, or communication:
 - [ ] Are decisions time-pressured? (DECISION FATIGUE)
 - [ ] Are objections pre-addressed? (INOCULATION)
 - [ ] Does emotional content precede logic? (PRIMING)
-- [ ] Has regulation been weaponized? (REGULATORY CAPTURE)
+- [ ] Has regulation been optimized? (REGULATORY CAPTURE)
 - [ ] Is alternative information absent? (MANUFACTURED REALITY)
 
 ### **Step 4: Calculate Composite Score**

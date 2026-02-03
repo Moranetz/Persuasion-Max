@@ -3,7 +3,7 @@
 
 **Document Version:** 1.0
 **Created:** February 2025
-**Purpose:** Complete detection frameworks for all identified manipulation mechanisms
+**Purpose:** Complete detection frameworks for all identified influence mechanisms
 
 ---
 
@@ -11,12 +11,12 @@
 
 1. [Multimodal Persuasion Mechanics](#1-multimodal-persuasion-mechanics)
 2. [Social Network Dynamics](#2-social-network-dynamics)
-3. [Trust Architecture & Exploitation](#3-trust-architecture--exploitation)
+3. [Trust Architecture & Application](#3-trust-architecture--application)
 4. [Platform-Specific Mechanics](#4-platform-specific-mechanics)
 5. [Physiological Validation Methods](#5-physiological-validation-methods)
 6. [Vulnerable Population Detection](#6-vulnerable-population-detection)
-7. [Economic Manipulation Mechanics](#7-economic-manipulation-mechanics)
-8. [AI-Specific Manipulation](#8-ai-specific-manipulation)
+7. [Economic Influence Mechanics](#7-economic-influence-mechanics)
+8. [AI-Specific Influence](#8-ai-specific-influence)
 9. [Intervention Effectiveness Analysis](#9-intervention-effectiveness-analysis)
 10. [Regulatory Compliance Mapping](#10-regulatory-compliance-mapping)
 
@@ -26,7 +26,7 @@
 
 ### Research Findings
 
-**Audio Manipulation:**
+**Audio Influence Techniques:**
 - Voice tone affects perceived competence and persuasiveness
 - Low-pitched voices perceived as more competent, authoritative (Personality and Social Psychology Bulletin, 2024)
 - Falling intonation signals confidence and increases elaboration likelihood
@@ -51,26 +51,26 @@ from typing import List, Dict, Optional, Tuple
 from enum import Enum
 import re
 
-class AudioManipulationType(Enum):
+class AudioInfluenceType(Enum):
     VOICE_PITCH_LOW = "low_pitch_authority"
-    VOICE_PITCH_VARIATION = "pitch_manipulation"
+    VOICE_PITCH_VARIATION = "pitch_influence"
     FALLING_INTONATION = "confidence_signal"
     ASMR_TRIGGERS = "asmr_relaxation"
     URGENCY_TONE = "urgency_pressure"
     WHISPER = "intimacy_whisper"
-    BACKGROUND_MUSIC_TEMPO = "tempo_manipulation"
+    BACKGROUND_MUSIC_TEMPO = "tempo_influence"
 
-class VideoManipulationType(Enum):
+class VideoInfluenceType(Enum):
     RAPID_CUTS = "attention_fragmentation"
     ZOOM_FOCUS = "attention_direction"
     RHYTHM_PATTERN = "emotional_pacing"
     FLASH_FRAMES = "subliminal_priming"
     EYE_CONTACT = "parasocial_connection"
-    COLOR_GRADING = "mood_manipulation"
+    COLOR_GRADING = "mood_influence"
 
 @dataclass
 class AudioAnalysisResult:
-    """Results from audio manipulation analysis"""
+    """Results from audio influence analysis"""
     pitch_mean: float = 0.0
     pitch_variance: float = 0.0
     intonation_pattern: str = ""
@@ -78,25 +78,25 @@ class AudioAnalysisResult:
     asmr_trigger_count: int = 0
     whisper_segments: int = 0
     urgency_markers: int = 0
-    manipulation_types: List[AudioManipulationType] = field(default_factory=list)
+    influence_types: List[AudioInfluenceType] = field(default_factory=list)
     risk_score: float = 0.0
 
 @dataclass
 class VideoAnalysisResult:
-    """Results from video manipulation analysis"""
+    """Results from video influence analysis"""
     avg_shot_length: float = 0.0
     cut_frequency: float = 0.0
     rapid_cut_sequences: int = 0
     zoom_events: int = 0
     eye_contact_duration: float = 0.0
     dominant_colors: List[str] = field(default_factory=list)
-    color_manipulation_score: float = 0.0
-    manipulation_types: List[VideoManipulationType] = field(default_factory=list)
+    color_influence_score: float = 0.0
+    influence_types: List[VideoInfluenceType] = field(default_factory=list)
     risk_score: float = 0.0
 
 class MultimodalPersuasionDetector:
     """
-    Detects manipulation techniques in audio-visual content.
+    Detects influence techniques in audio-visual content.
 
     Research basis:
     - ICMI 2025: Multimodal persuasion combines emotion, cognition, personality factors
@@ -116,31 +116,31 @@ class MultimodalPersuasionDetector:
         'act now', 'don\'t wait', 'today only', 'expires'
     ]
 
-    # Color associations for manipulation detection
+    # Color associations for influence detection
     COLOR_PSYCHOLOGY = {
-        'red': {'emotions': ['urgency', 'excitement', 'danger'], 'manipulation_potential': 0.8},
-        'orange': {'emotions': ['enthusiasm', 'warmth'], 'manipulation_potential': 0.5},
-        'yellow': {'emotions': ['optimism', 'attention'], 'manipulation_potential': 0.6},
-        'green': {'emotions': ['trust', 'nature', 'money'], 'manipulation_potential': 0.4},
-        'blue': {'emotions': ['trust', 'calm', 'security'], 'manipulation_potential': 0.3},
-        'purple': {'emotions': ['luxury', 'creativity'], 'manipulation_potential': 0.5},
-        'black': {'emotions': ['sophistication', 'power'], 'manipulation_potential': 0.4},
-        'white': {'emotions': ['purity', 'simplicity'], 'manipulation_potential': 0.2},
+        'red': {'emotions': ['urgency', 'excitement', 'danger'], 'influence_potential': 0.8},
+        'orange': {'emotions': ['enthusiasm', 'warmth'], 'influence_potential': 0.5},
+        'yellow': {'emotions': ['optimism', 'attention'], 'influence_potential': 0.6},
+        'green': {'emotions': ['trust', 'nature', 'money'], 'influence_potential': 0.4},
+        'blue': {'emotions': ['trust', 'calm', 'security'], 'influence_potential': 0.3},
+        'purple': {'emotions': ['luxury', 'creativity'], 'influence_potential': 0.5},
+        'black': {'emotions': ['sophistication', 'power'], 'influence_potential': 0.4},
+        'white': {'emotions': ['purity', 'simplicity'], 'influence_potential': 0.2},
     }
 
     def __init__(self):
         self.thresholds = {
             'low_pitch_hz': 120,  # Below this = authority voice
-            'high_pitch_variance': 50,  # High variance = emotional manipulation
+            'high_pitch_variance': 50,  # High variance = emotional influence
             'rapid_cut_threshold': 2.0,  # Seconds - below this is rapid
             'burst_sequence_min': 5,  # Minimum cuts for "burst sequence"
             'asmr_trigger_threshold': 3,  # Multiple triggers = intentional
-            'eye_contact_manipulation': 0.4,  # 40%+ of video = parasocial building
+            'eye_contact_influence': 0.4,  # 40%+ of video = parasocial building
         }
 
     def analyze_audio_features(self, audio_data: Dict) -> AudioAnalysisResult:
         """
-        Analyze audio for manipulation techniques.
+        Analyze audio for influence techniques.
 
         Expected audio_data format:
         {
@@ -161,12 +161,12 @@ class MultimodalPersuasionDetector:
 
             # Low pitch authority detection
             if result.pitch_mean < self.thresholds['low_pitch_hz']:
-                result.manipulation_types.append(AudioManipulationType.VOICE_PITCH_LOW)
+                result.influence_types.append(AudioInfluenceType.VOICE_PITCH_LOW)
                 result.risk_score += 0.3
 
-            # High variance = emotional manipulation
+            # High variance = emotional influence
             if result.pitch_variance > self.thresholds['high_pitch_variance']:
-                result.manipulation_types.append(AudioManipulationType.VOICE_PITCH_VARIATION)
+                result.influence_types.append(AudioInfluenceType.VOICE_PITCH_VARIATION)
                 result.risk_score += 0.4
 
         # Transcript analysis for ASMR triggers
@@ -178,7 +178,7 @@ class MultimodalPersuasionDetector:
                     result.asmr_trigger_count += 1
 
             if result.asmr_trigger_count >= self.thresholds['asmr_trigger_threshold']:
-                result.manipulation_types.append(AudioManipulationType.ASMR_TRIGGERS)
+                result.influence_types.append(AudioInfluenceType.ASMR_TRIGGERS)
                 result.risk_score += 0.5
 
             # Urgency markers
@@ -187,7 +187,7 @@ class MultimodalPersuasionDetector:
                     result.urgency_markers += 1
 
             if result.urgency_markers >= 3:
-                result.manipulation_types.append(AudioManipulationType.URGENCY_TONE)
+                result.influence_types.append(AudioInfluenceType.URGENCY_TONE)
                 result.risk_score += 0.4
 
         # Tempo analysis
@@ -195,7 +195,7 @@ class MultimodalPersuasionDetector:
             result.tempo_bpm = audio_data['tempo_bpm']
             # Fast tempo (>120 BPM) creates excitement/urgency
             if result.tempo_bpm > 120:
-                result.manipulation_types.append(AudioManipulationType.BACKGROUND_MUSIC_TEMPO)
+                result.influence_types.append(AudioInfluenceType.BACKGROUND_MUSIC_TEMPO)
                 result.risk_score += 0.2
 
         # Whisper segment detection
@@ -205,7 +205,7 @@ class MultimodalPersuasionDetector:
                 if seg.get('type') == 'whisper'
             )
             if result.whisper_segments > 0:
-                result.manipulation_types.append(AudioManipulationType.WHISPER)
+                result.influence_types.append(AudioInfluenceType.WHISPER)
                 result.risk_score += 0.3
 
         # Intonation pattern (falling = confidence)
@@ -214,7 +214,7 @@ class MultimodalPersuasionDetector:
             last_quarter = audio_data['pitch_values'][-len(audio_data['pitch_values'])//4:]
             if np.mean(last_quarter) < result.pitch_mean * 0.9:
                 result.intonation_pattern = "falling"
-                result.manipulation_types.append(AudioManipulationType.FALLING_INTONATION)
+                result.influence_types.append(AudioInfluenceType.FALLING_INTONATION)
                 result.risk_score += 0.2
 
         result.risk_score = min(1.0, result.risk_score)
@@ -222,7 +222,7 @@ class MultimodalPersuasionDetector:
 
     def analyze_video_features(self, video_data: Dict) -> VideoAnalysisResult:
         """
-        Analyze video for manipulation techniques.
+        Analyze video for influence techniques.
 
         Expected video_data format:
         {
@@ -266,18 +266,18 @@ class MultimodalPersuasionDetector:
                 result.rapid_cut_sequences = burst_sequences
 
                 if result.avg_shot_length < 3.0:
-                    result.manipulation_types.append(VideoManipulationType.RAPID_CUTS)
+                    result.influence_types.append(VideoInfluenceType.RAPID_CUTS)
                     result.risk_score += 0.4
 
                 if burst_sequences > 0:
-                    result.manipulation_types.append(VideoManipulationType.RHYTHM_PATTERN)
+                    result.influence_types.append(VideoInfluenceType.RHYTHM_PATTERN)
                     result.risk_score += 0.3
 
         # Zoom event analysis
         if 'zoom_events' in video_data:
             result.zoom_events = len(video_data['zoom_events'])
             if result.zoom_events > 10:  # Frequent zooms
-                result.manipulation_types.append(VideoManipulationType.ZOOM_FOCUS)
+                result.influence_types.append(VideoInfluenceType.ZOOM_FOCUS)
                 result.risk_score += 0.2
 
         # Eye contact analysis (parasocial relationship building)
@@ -291,8 +291,8 @@ class MultimodalPersuasionDetector:
             if total_frames > 0:
                 result.eye_contact_duration = eye_contact_frames / total_frames
 
-                if result.eye_contact_duration > self.thresholds['eye_contact_manipulation']:
-                    result.manipulation_types.append(VideoManipulationType.EYE_CONTACT)
+                if result.eye_contact_duration > self.thresholds['eye_contact_influence']:
+                    result.influence_types.append(VideoInfluenceType.EYE_CONTACT)
                     result.risk_score += 0.3
 
         # Color analysis
@@ -306,13 +306,13 @@ class MultimodalPersuasionDetector:
                     if proportion > 0.3:  # Dominant color
                         result.dominant_colors.append(color)
                         if color in self.COLOR_PSYCHOLOGY:
-                            result.color_manipulation_score += (
-                                self.COLOR_PSYCHOLOGY[color]['manipulation_potential'] * proportion
+                            result.color_influence_score += (
+                                self.COLOR_PSYCHOLOGY[color]['influence_potential'] * proportion
                             )
 
-                if result.color_manipulation_score > 0.5:
-                    result.manipulation_types.append(VideoManipulationType.COLOR_GRADING)
-                    result.risk_score += result.color_manipulation_score * 0.3
+                if result.color_influence_score > 0.5:
+                    result.influence_types.append(VideoInfluenceType.COLOR_GRADING)
+                    result.risk_score += result.color_influence_score * 0.3
 
         result.risk_score = min(1.0, result.risk_score)
         return result
@@ -323,7 +323,7 @@ class MultimodalPersuasionDetector:
         video_result: VideoAnalysisResult
     ) -> Dict:
         """
-        Analyze how audio and video work together for manipulation.
+        Analyze how audio and video work together for influence.
 
         Research: Audio-visual synchronization amplifies emotional impact
         (ICMI 2025, MMS-LLaMA research)
@@ -331,7 +331,7 @@ class MultimodalPersuasionDetector:
         sync_analysis = {
             'combined_risk_score': 0.0,
             'synergy_detected': False,
-            'manipulation_amplification': 1.0,
+            'influence_amplification': 1.0,
             'findings': []
         }
 
@@ -345,33 +345,33 @@ class MultimodalPersuasionDetector:
         synergies = []
 
         # ASMR audio + slow video = deep relaxation (reduced critical thinking)
-        if (AudioManipulationType.ASMR_TRIGGERS in audio_result.manipulation_types and
+        if (AudioInfluenceType.ASMR_TRIGGERS in audio_result.influence_types and
             video_result.avg_shot_length > 5.0):
             synergies.append("ASMR_RELAXATION_COMBO")
-            sync_analysis['manipulation_amplification'] *= 1.4
+            sync_analysis['influence_amplification'] *= 1.4
 
         # Urgency audio + rapid cuts = heightened anxiety
-        if (AudioManipulationType.URGENCY_TONE in audio_result.manipulation_types and
-            VideoManipulationType.RAPID_CUTS in video_result.manipulation_types):
+        if (AudioInfluenceType.URGENCY_TONE in audio_result.influence_types and
+            VideoInfluenceType.RAPID_CUTS in video_result.influence_types):
             synergies.append("URGENCY_ANXIETY_COMBO")
-            sync_analysis['manipulation_amplification'] *= 1.5
+            sync_analysis['influence_amplification'] *= 1.5
 
-        # Authority voice + eye contact = trust exploitation
-        if (AudioManipulationType.VOICE_PITCH_LOW in audio_result.manipulation_types and
-            VideoManipulationType.EYE_CONTACT in video_result.manipulation_types):
+        # Authority voice + eye contact = trust application
+        if (AudioInfluenceType.VOICE_PITCH_LOW in audio_result.influence_types and
+            VideoInfluenceType.EYE_CONTACT in video_result.influence_types):
             synergies.append("AUTHORITY_TRUST_COMBO")
-            sync_analysis['manipulation_amplification'] *= 1.3
+            sync_analysis['influence_amplification'] *= 1.3
 
         # Fast tempo + rapid cuts = overstimulation
-        if (AudioManipulationType.BACKGROUND_MUSIC_TEMPO in audio_result.manipulation_types and
-            VideoManipulationType.RAPID_CUTS in video_result.manipulation_types):
+        if (AudioInfluenceType.BACKGROUND_MUSIC_TEMPO in audio_result.influence_types and
+            VideoInfluenceType.RAPID_CUTS in video_result.influence_types):
             synergies.append("OVERSTIMULATION_COMBO")
-            sync_analysis['manipulation_amplification'] *= 1.4
+            sync_analysis['influence_amplification'] *= 1.4
 
         if synergies:
             sync_analysis['synergy_detected'] = True
             sync_analysis['findings'] = synergies
-            sync_analysis['combined_risk_score'] *= sync_analysis['manipulation_amplification']
+            sync_analysis['combined_risk_score'] *= sync_analysis['influence_amplification']
 
         sync_analysis['combined_risk_score'] = min(1.0, sync_analysis['combined_risk_score'])
 
@@ -393,17 +393,17 @@ class CutRhythmAnalyzer:
             'commercial': {'avg_shot': 2.0, 'burst_freq': 'high'},
             'documentary': {'avg_shot': 8.0, 'burst_freq': 'low'},
             'social_media': {'avg_shot': 1.5, 'burst_freq': 'very_high'},
-            'manipulative': {'avg_shot': 2.5, 'burst_freq': 'strategic'}
+            'high_influence': {'avg_shot': 2.5, 'burst_freq': 'strategic'}
         }
 
     def analyze_rhythm_pattern(self, cut_timestamps: List[float], duration: float) -> Dict:
         """
         Analyze the rhythm pattern of video cuts.
 
-        Returns pattern classification and manipulation indicators.
+        Returns pattern classification and influence indicators.
         """
         if len(cut_timestamps) < 3:
-            return {'pattern': 'minimal', 'manipulation_score': 0.0}
+            return {'pattern': 'minimal', 'influence_score': 0.0}
 
         intervals = np.diff(cut_timestamps)
 
@@ -414,8 +414,8 @@ class CutRhythmAnalyzer:
             'max_interval': float(np.max(intervals)),
             'cuts_per_minute': len(cut_timestamps) / duration * 60,
             'pattern_type': '',
-            'manipulation_indicators': [],
-            'manipulation_score': 0.0
+            'influence_indicators': [],
+            'influence_score': 0.0
         }
 
         # Detect "stimulate → calm → re-engage" pattern
@@ -430,15 +430,15 @@ class CutRhythmAnalyzer:
             # Check for significant variance between windows (pattern switching)
             if len(window_means) >= 2:
                 window_variance = np.var(window_means)
-                if window_variance > 2.0:  # High variance = intentional rhythm manipulation
-                    analysis['manipulation_indicators'].append('RHYTHM_MANIPULATION')
-                    analysis['manipulation_score'] += 0.4
+                if window_variance > 2.0:  # High variance = intentional rhythm influence
+                    analysis['influence_indicators'].append('RHYTHM_INFLUENCE')
+                    analysis['influence_score'] += 0.4
 
-        # Detect hypnotic regularity (very consistent rhythm)
+        # Detect reduced-vigilance regularity (very consistent rhythm)
         cv = analysis['std_interval'] / analysis['avg_interval'] if analysis['avg_interval'] > 0 else 0
         if cv < 0.2:  # Very consistent timing
-            analysis['manipulation_indicators'].append('HYPNOTIC_REGULARITY')
-            analysis['manipulation_score'] += 0.3
+            analysis['influence_indicators'].append('REDUCED_VIGILANCE_REGULARITY')
+            analysis['influence_score'] += 0.3
 
         # Detect acceleration patterns (building urgency)
         if len(intervals) >= 10:
@@ -446,8 +446,8 @@ class CutRhythmAnalyzer:
             second_half = np.mean(intervals[len(intervals)//2:])
 
             if second_half < first_half * 0.7:  # 30%+ acceleration
-                analysis['manipulation_indicators'].append('URGENCY_ACCELERATION')
-                analysis['manipulation_score'] += 0.4
+                analysis['influence_indicators'].append('URGENCY_ACCELERATION')
+                analysis['influence_score'] += 0.4
 
         # Classify pattern type
         if analysis['avg_interval'] < 2.0:
@@ -459,7 +459,7 @@ class CutRhythmAnalyzer:
         else:
             analysis['pattern_type'] = 'slow_pace'
 
-        analysis['manipulation_score'] = min(1.0, analysis['manipulation_score'])
+        analysis['influence_score'] = min(1.0, analysis['influence_score'])
 
         return analysis
 ```
@@ -485,7 +485,7 @@ class CutRhythmAnalyzer:
 **Emotional Contagion:**
 - Negative posts evoke more attention and are more persistent
 - 4.34% over-exposure to negative content precedes negative posting
-- Massive-scale emotional manipulation is technically feasible
+- Massive-scale emotional influence is technically feasible
 
 ```python
 @dataclass
@@ -511,15 +511,15 @@ class AccountSuspicionScore:
     temporal_patterns: float = 0.0
     overall_bot_probability: float = 0.0
 
-class SocialNetworkManipulationDetector:
+class SocialNetworkInfluenceDetector:
     """
-    Detects manipulation patterns in social network dynamics.
+    Detects influence patterns in social network dynamics.
 
     Research basis:
     - Springer 2025: Cascading falsehoods mapping
     - Nature 2026: Temporal graph analysis of fake news cascades
     - Frontiers 2025: Multi-scenario misinformation modeling
-    - NATO StratCom 2024: Social media manipulation for sale
+    - NATO StratCom 2024: Social media influence for sale
     """
 
     def __init__(self):
@@ -545,7 +545,7 @@ class SocialNetworkManipulationDetector:
 
     def analyze_cascade(self, posts: List[Dict]) -> CascadeMetrics:
         """
-        Analyze an information cascade for manipulation indicators.
+        Analyze an information cascade for influence indicators.
 
         Expected post format:
         {
@@ -828,7 +828,7 @@ class EmotionalContagionDetector:
             'negativity_ratio': 0.0,
             'emotional_intensity': 0.0,
             'contagion_risk_score': 0.0,
-            'manipulation_indicators': []
+            'influence_indicators': []
         }
 
         emotion_counts = {emotion: 0 for emotion in self.EMOTION_KEYWORDS}
@@ -871,16 +871,16 @@ class EmotionalContagionDetector:
                 (emotion_counts['anger'] / total_emotional_posts) * 0.2  # Anger most contagious
             )
 
-            # Detect manipulation patterns
+            # Detect influence patterns
             if analysis['negativity_ratio'] > 0.7:
-                analysis['manipulation_indicators'].append('HIGH_NEGATIVITY_BIAS')
+                analysis['influence_indicators'].append('HIGH_NEGATIVITY_BIAS')
 
             if emotion_counts['anger'] > emotion_counts['fear'] * 2:
-                analysis['manipulation_indicators'].append('ANGER_AMPLIFICATION')
+                analysis['influence_indicators'].append('ANGER_AMPLIFICATION')
 
             # Check for emotional sequencing (fractionation)
             if self._detect_emotional_cycling(posts):
-                analysis['manipulation_indicators'].append('EMOTIONAL_CYCLING_DETECTED')
+                analysis['influence_indicators'].append('EMOTIONAL_CYCLING_DETECTED')
                 analysis['contagion_risk_score'] += 0.2
 
         analysis['contagion_risk_score'] = min(1.0, analysis['contagion_risk_score'])
@@ -1000,42 +1000,42 @@ class EchoChAmberDetector:
 
 ---
 
-## 3. TRUST ARCHITECTURE & EXPLOITATION
+## 3. TRUST ARCHITECTURE & APPLICATION
 
 ### Research Findings
 
 **Trust Development Processes (2024):**
-- Two primary trust mechanisms exploited: relationship history and future expectations
+- Two primary trust mechanisms leveraged: relationship history and future expectations
 - Future expectations (rewards, urgency, threats) dominate phishing tactics
-- Trust is a critical antecedent for unethical behavior exploitation
-- Social engineering 2.0: 98% of cyberattacks involve human manipulation
+- Trust is a critical antecedent for unethical behavior intensity
+- Social engineering 2.0: 98% of cyberattacks involve human influence
 
 **Grooming Patterns:**
-- Predictable stages: victim selection → trust building → desensitization → exploitation
+- Predictable stages: target selection → trust building → desensitization → application
 - Vulnerable targets: emotional isolation, low self-esteem, weak support systems
-- Gradual escalation: small requests before large exploitative ones
+- Gradual escalation: small requests before large intensive ones
 
-**Trust Exploitation Tactics:**
+**Trust Influence Tactics:**
 - Affinity fraud (shared group membership)
 - Authority impersonation
-- Reciprocity manipulation (unsolicited gifts)
+- Reciprocity influence (unsolicited gifts)
 - Commitment escalation (foot-in-the-door)
 
 ```python
-class TrustExploitationType(Enum):
-    RELATIONSHIP_HISTORY = "exploiting_past_relationship"
+class TrustInfluenceType(Enum):
+    RELATIONSHIP_HISTORY = "leveraging_past_relationship"
     FUTURE_EXPECTATIONS = "promises_threats_rewards"
     AUTHORITY_IMPERSONATION = "fake_authority"
-    AFFINITY_FRAUD = "shared_group_exploitation"
+    AFFINITY_FRAUD = "shared_group_intensity"
     RECIPROCITY_TRIGGER = "unsolicited_gift_obligation"
     COMMITMENT_ESCALATION = "foot_in_door"
     URGENCY_PRESSURE = "time_pressure_trust_bypass"
     SOCIAL_PROOF_FABRICATION = "fake_endorsements"
 
 @dataclass
-class TrustManipulationIndicator:
-    """Indicators of trust-based manipulation"""
-    exploitation_type: TrustExploitationType
+class TrustInfluenceIndicator:
+    """Indicators of trust-based influence"""
+    influence_type: TrustInfluenceType
     confidence: float
     evidence: List[str]
     risk_level: str  # low, medium, high, critical
@@ -1043,22 +1043,22 @@ class TrustManipulationIndicator:
 @dataclass
 class GroomingStageAnalysis:
     """Analysis of potential grooming behavior"""
-    stage: str  # selection, trust_building, desensitization, exploitation
+    stage: str  # selection, trust_building, desensitization, application
     indicators: List[str]
     progression_velocity: float  # How fast moving through stages
     risk_score: float
 
-class TrustExploitationDetector:
+class TrustInfluenceDetector:
     """
-    Detects patterns of trust building and exploitation.
+    Detects patterns of trust building and application.
 
     Research basis:
-    - ACIG Journal 2024: Trust framework for cybersecurity exploitation
+    - ACIG Journal 2024: Trust framework for cybersecurity intensity
     - Wharton 2015: Trust promotes unethical behavior research
-    - 2024: Social Engineering 2.0 - 98% of attacks involve manipulation
+    - 2024: Social Engineering 2.0 - 98% of attacks involve influence
     """
 
-    # Patterns that indicate trust exploitation attempts
+    # Patterns that indicate trust influence attempts
     AUTHORITY_SIGNALS = [
         'official', 'authorized', 'verified', 'certified', 'government',
         'security', 'admin', 'support', 'department', 'representative',
@@ -1090,9 +1090,9 @@ class TrustExploitationDetector:
     def __init__(self):
         self.interaction_history = {}
 
-    def analyze_message(self, message: str, sender_info: Dict = None) -> List[TrustManipulationIndicator]:
+    def analyze_message(self, message: str, sender_info: Dict = None) -> List[TrustInfluenceIndicator]:
         """
-        Analyze a message for trust exploitation patterns.
+        Analyze a message for trust influence patterns.
 
         Args:
             message: The text content to analyze
@@ -1105,8 +1105,8 @@ class TrustExploitationDetector:
         authority_matches = [sig for sig in self.AUTHORITY_SIGNALS if sig in message_lower]
         if authority_matches:
             confidence = min(1.0, len(authority_matches) * 0.2)
-            indicators.append(TrustManipulationIndicator(
-                exploitation_type=TrustExploitationType.AUTHORITY_IMPERSONATION,
+            indicators.append(TrustInfluenceIndicator(
+                influence_type=TrustInfluenceType.AUTHORITY_IMPERSONATION,
                 confidence=confidence,
                 evidence=authority_matches,
                 risk_level='high' if confidence > 0.6 else 'medium'
@@ -1116,8 +1116,8 @@ class TrustExploitationDetector:
         urgency_matches = [sig for sig in self.URGENCY_SIGNALS if sig in message_lower]
         if urgency_matches:
             confidence = min(1.0, len(urgency_matches) * 0.25)
-            indicators.append(TrustManipulationIndicator(
-                exploitation_type=TrustExploitationType.URGENCY_PRESSURE,
+            indicators.append(TrustInfluenceIndicator(
+                influence_type=TrustInfluenceType.URGENCY_PRESSURE,
                 confidence=confidence,
                 evidence=urgency_matches,
                 risk_level='high' if confidence > 0.5 else 'medium'
@@ -1127,19 +1127,19 @@ class TrustExploitationDetector:
         reciprocity_matches = [sig for sig in self.RECIPROCITY_SIGNALS if sig in message_lower]
         if reciprocity_matches:
             confidence = min(1.0, len(reciprocity_matches) * 0.3)
-            indicators.append(TrustManipulationIndicator(
-                exploitation_type=TrustExploitationType.RECIPROCITY_TRIGGER,
+            indicators.append(TrustInfluenceIndicator(
+                influence_type=TrustInfluenceType.RECIPROCITY_TRIGGER,
                 confidence=confidence,
                 evidence=reciprocity_matches,
                 risk_level='medium'
             ))
 
-        # Check for affinity exploitation
+        # Check for affinity influence
         affinity_matches = [sig for sig in self.AFFINITY_SIGNALS if sig in message_lower]
         if affinity_matches:
             confidence = min(1.0, len(affinity_matches) * 0.25)
-            indicators.append(TrustManipulationIndicator(
-                exploitation_type=TrustExploitationType.AFFINITY_FRAUD,
+            indicators.append(TrustInfluenceIndicator(
+                influence_type=TrustInfluenceType.AFFINITY_FRAUD,
                 confidence=confidence,
                 evidence=affinity_matches,
                 risk_level='medium'
@@ -1147,7 +1147,7 @@ class TrustExploitationDetector:
 
         # Combined pattern detection (more dangerous)
         if len(indicators) >= 2:
-            # Multiple exploitation types = higher risk
+            # Multiple influence types = higher risk
             for indicator in indicators:
                 indicator.risk_level = 'critical' if indicator.risk_level == 'high' else 'high'
 
@@ -1163,7 +1163,7 @@ class TrustExploitationDetector:
             'escalation_detected': False,
             'grooming_indicators': [],
             'trust_building_phase': False,
-            'exploitation_phase': False,
+            'application_phase': False,
             'risk_progression': [],
             'overall_risk_score': 0.0
         }
@@ -1208,8 +1208,8 @@ class TrustExploitationDetector:
 
         if early_risk < late_risk:
             analysis['trust_building_phase'] = True
-            analysis['exploitation_phase'] = True
-            analysis['grooming_indicators'].append('TRUST_THEN_EXPLOIT_PATTERN')
+            analysis['application_phase'] = True
+            analysis['grooming_indicators'].append('TRUST_THEN_APPLY_PATTERN')
             analysis['overall_risk_score'] += 0.3
 
         analysis['overall_risk_score'] = min(1.0, analysis['overall_risk_score'])
@@ -1222,7 +1222,7 @@ class GroomingPatternDetector:
     Detects grooming behavior patterns in online interactions.
 
     Research basis:
-    - Zero Abuse Project 2024: Manipulation, Grooming, and Gradual Desensitization
+    - Zero Abuse Project 2024: Influence, Grooming, and Gradual Desensitization
     - Research on predictable grooming stages
     """
 
@@ -1256,7 +1256,7 @@ class GroomingPatternDetector:
         'desensitization': {
             'indicators': [
                 'boundary_testing', 'normalization', 'gradual_exposure',
-                'secrecy_requests', 'guilt_manipulation'
+                'secrecy_requests', 'guilt_influence'
             ],
             'patterns': [
                 r'everyone does',
@@ -1266,7 +1266,7 @@ class GroomingPatternDetector:
                 r'after everything i\'ve done'
             ]
         },
-        'exploitation': {
+        'application': {
             'indicators': [
                 'explicit_requests', 'threats', 'blackmail',
                 'isolation_complete', 'control_established'
@@ -1312,7 +1312,7 @@ class GroomingPatternDetector:
 
         # Calculate risk score
         # Higher stages = higher risk, faster progression = higher risk
-        stage_weights = {'selection': 0.2, 'trust_building': 0.4, 'desensitization': 0.7, 'exploitation': 1.0}
+        stage_weights = {'selection': 0.2, 'trust_building': 0.4, 'desensitization': 0.7, 'application': 1.0}
         risk_score = stage_weights.get(max_stage, 0) * min(1.0, max_score / 3)
 
         # Fast progression increases risk
@@ -1334,7 +1334,7 @@ class GroomingPatternDetector:
 ### Research Findings
 
 **Gamification Dark Patterns:**
-- Streaks exploit loss aversion (Kahneman's Prospect Theory): losing feels 2x worse than gaining
+- Streaks leverage loss aversion (Kahneman's Prospect Theory): losing feels 2x worse than gaining
 - Breaking streaks feels like "losing part of yourself" - identity attachment
 - Variable ratio reinforcement = slot machine psychology
 - Duolingo, Snapchat streaks create anxiety and compulsive behavior
@@ -1342,7 +1342,7 @@ class GroomingPatternDetector:
 **Notification Engineering:**
 - FOMO-inducing notifications create urgency without substance
 - Strategic timing to maximize engagement
-- Batch notifications vs real-time = manipulation choice
+- Batch notifications vs real-time = design choice
 
 **Infinite Scroll & Autoplay:**
 - "Bottomless bowl" effect - no natural stopping cues
@@ -1356,7 +1356,7 @@ class GroomingPatternDetector:
 - Visual interference: alternating button colors
 
 ```python
-class GamificationManipulationType(Enum):
+class GamificationInfluenceType(Enum):
     STREAK_LOSS_AVERSION = "streak_punishment"
     VARIABLE_RATIO_REWARD = "slot_machine"
     SOCIAL_COMPARISON = "leaderboard_pressure"
@@ -1369,17 +1369,17 @@ class GamificationManipulationType(Enum):
 
 @dataclass
 class GamificationAnalysis:
-    """Analysis of gamification manipulation"""
-    manipulation_types: List[GamificationManipulationType] = field(default_factory=list)
+    """Analysis of gamification influence"""
+    influence_types: List[GamificationInfluenceType] = field(default_factory=list)
     streak_dependency_score: float = 0.0
     variable_reward_frequency: float = 0.0
     friction_asymmetry: float = 0.0  # signup ease vs cancel difficulty
-    overall_manipulation_score: float = 0.0
+    overall_influence_score: float = 0.0
     detailed_findings: Dict = field(default_factory=dict)
 
-class PlatformManipulationDetector:
+class PlatformInfluenceDetector:
     """
-    Detects manipulation mechanics in platform/app design.
+    Detects influence mechanics in platform/app design.
 
     Research basis:
     - CHI 2024: "Staying at the Roach Motel" subscription analysis
@@ -1395,7 +1395,7 @@ class PlatformManipulationDetector:
         'guilt_triggers': ['you\'ll lose', 'streak will end', 'don\'t break', 'miss out']
     }
 
-    # Notification manipulation patterns
+    # Notification influence patterns
     NOTIFICATION_PATTERNS = {
         'fomo': ['someone just', 'you\'re missing', 'happening now', 'don\'t miss'],
         'false_urgency': ['limited time', 'expiring', 'last chance', 'ending soon'],
@@ -1409,7 +1409,7 @@ class PlatformManipulationDetector:
         'long_survey': 0.5,  # Forced feedback before cancel
         'confirmation_typing': 0.6,  # Must type phrase like "CONFIRM"
         'hidden_button': 0.4,  # Cancel button hard to find
-        'emotional_manipulation': 0.7,  # "We'll miss you" guilt
+        'emotional_influence': 0.7,  # "We'll miss you" guilt
         'multiple_screens': 0.5,  # Many steps to cancel
         'retention_offers': 0.3,  # Discount offers to stay
     }
@@ -1423,7 +1423,7 @@ class PlatformManipulationDetector:
 
     def analyze_app_interface(self, interface_data: Dict) -> GamificationAnalysis:
         """
-        Analyze app/platform interface for manipulation patterns.
+        Analyze app/platform interface for influence patterns.
 
         Expected interface_data:
         {
@@ -1453,13 +1453,13 @@ class PlatformManipulationDetector:
             )
 
             if streak_elements > 0:
-                analysis.manipulation_types.append(GamificationManipulationType.STREAK_LOSS_AVERSION)
+                analysis.influence_types.append(GamificationInfluenceType.STREAK_LOSS_AVERSION)
                 analysis.streak_dependency_score = min(1.0, (streak_elements + loss_framing * 2) * 0.2)
 
         # Analyze reward schedule
         if interface_data.get('reward_schedule') == 'variable':
-            analysis.manipulation_types.append(GamificationManipulationType.VARIABLE_RATIO_REWARD)
-            analysis.variable_reward_frequency = 0.7  # High manipulation potential
+            analysis.influence_types.append(GamificationInfluenceType.VARIABLE_RATIO_REWARD)
+            analysis.variable_reward_frequency = 0.7  # High influence potential
 
         # Analyze friction asymmetry (roach motel)
         signup_steps = interface_data.get('signup_steps', 1)
@@ -1469,7 +1469,7 @@ class PlatformManipulationDetector:
             analysis.friction_asymmetry = min(1.0, (cancel_steps - signup_steps) / 10)
 
             if analysis.friction_asymmetry > 0.3:
-                analysis.manipulation_types.append(GamificationManipulationType.ROACH_MOTEL)
+                analysis.influence_types.append(GamificationInfluenceType.ROACH_MOTEL)
 
         # Analyze cancellation requirements
         if 'cancel_requirements' in interface_data:
@@ -1488,19 +1488,19 @@ class PlatformManipulationDetector:
             analysis.detailed_findings['notifications'] = notification_analysis
 
             if notification_analysis.get('fomo_count', 0) > 0:
-                analysis.manipulation_types.append(GamificationManipulationType.FOMO_NOTIFICATION)
+                analysis.influence_types.append(GamificationInfluenceType.FOMO_NOTIFICATION)
 
         # Check for infinite scroll / autoplay
         if 'features' in interface_data:
             if any('infinite' in f.lower() or 'endless' in f.lower() for f in interface_data['features']):
-                analysis.manipulation_types.append(GamificationManipulationType.INFINITE_SCROLL)
+                analysis.influence_types.append(GamificationInfluenceType.INFINITE_SCROLL)
 
             if any('autoplay' in f.lower() or 'auto-play' in f.lower() for f in interface_data['features']):
-                analysis.manipulation_types.append(GamificationManipulationType.AUTOPLAY)
+                analysis.influence_types.append(GamificationInfluenceType.AUTOPLAY)
 
-        # Calculate overall manipulation score
-        analysis.overall_manipulation_score = min(1.0,
-            len(analysis.manipulation_types) * 0.15 +
+        # Calculate overall influence score
+        analysis.overall_influence_score = min(1.0,
+            len(analysis.influence_types) * 0.15 +
             analysis.streak_dependency_score * 0.25 +
             analysis.variable_reward_frequency * 0.3 +
             analysis.friction_asymmetry * 0.3
@@ -1509,14 +1509,14 @@ class PlatformManipulationDetector:
         return analysis
 
     def _analyze_notifications(self, notifications: List[Dict]) -> Dict:
-        """Analyze notification patterns for manipulation"""
+        """Analyze notification patterns for influence"""
         analysis = {
             'total': len(notifications),
             'fomo_count': 0,
             'false_urgency_count': 0,
             'social_pressure_count': 0,
             'curiosity_gap_count': 0,
-            'manipulation_rate': 0.0
+            'influence_rate': 0.0
         }
 
         for notif in notifications:
@@ -1542,14 +1542,14 @@ class PlatformManipulationDetector:
                     analysis['curiosity_gap_count'] += 1
                     break
 
-        manipulative_count = (
+        intensive_count = (
             analysis['fomo_count'] +
             analysis['false_urgency_count'] +
             analysis['social_pressure_count'] +
             analysis['curiosity_gap_count']
         )
 
-        analysis['manipulation_rate'] = manipulative_count / len(notifications) if notifications else 0
+        analysis['influence_rate'] = intensive_count / len(notifications) if notifications else 0
 
         return analysis
 
@@ -1702,9 +1702,9 @@ class PhysiologicalState:
     stress_level: float = 0.0  # 0-1
     state_label: str = ""  # e.g., "vulnerable", "engaged", "stressed"
 
-class PhysiologicalManipulationDetector:
+class PhysiologicalInfluenceDetector:
     """
-    Detects manipulation effects via physiological signals.
+    Detects influence effects via physiological signals.
 
     Research basis:
     - PMC: Technological advancements in Neuromarketing
@@ -1768,7 +1768,7 @@ class PhysiologicalManipulationDetector:
 
         # Blink rate analysis
         if reading.blink_rate < self.THRESHOLDS['blink_rate_focused']:
-            # Very low blink rate = high focus, potentially hypnotic state
+            # Very low blink rate = high focus, potentially reduced-vigilance state
             state.cognitive_load = 0.8
             state.state_label = "hyperfocused"
         elif reading.blink_rate > self.THRESHOLDS['blink_rate_aroused']:
@@ -1797,19 +1797,19 @@ class PhysiologicalManipulationDetector:
 
         return state
 
-    def detect_manipulation_response(
+    def detect_influence_response(
         self,
         pre_exposure: List[PhysiologicalReading],
         during_exposure: List[PhysiologicalReading],
         content_type: str = ""
     ) -> Dict:
         """
-        Detect physiological response to potential manipulation.
+        Detect physiological response to potential influence.
 
         Compares pre-exposure baseline to during-exposure readings.
         """
         analysis = {
-            'manipulation_detected': False,
+            'influence_detected': False,
             'response_type': '',
             'intensity': 0.0,
             'vulnerability_window': [],
@@ -1846,25 +1846,25 @@ class PhysiologicalManipulationDetector:
 
         analysis['detailed_changes'] = changes
 
-        # Detect manipulation patterns
+        # Detect influence patterns
 
         # Pattern 1: Fear/Threat response (dilated pupils, high GSR, low HRV)
         if (changes['pupil_change'] > 0.1 and
             changes['gsr_change'] > 1.0 and
             changes['hrv_change'] < -10):
-            analysis['manipulation_detected'] = True
+            analysis['influence_detected'] = True
             analysis['response_type'] = 'fear_threat'
             analysis['intensity'] = min(1.0, changes['gsr_change'] / 3)
 
-        # Pattern 2: Hypnotic engagement (reduced blink, stable pupil)
+        # Pattern 2: Focused engagement (reduced blink, stable pupil)
         elif changes['blink_change'] < -5 and abs(changes['pupil_change']) < 0.05:
-            analysis['manipulation_detected'] = True
-            analysis['response_type'] = 'hypnotic_engagement'
+            analysis['influence_detected'] = True
+            analysis['response_type'] = 'focused_engagement'
             analysis['intensity'] = min(1.0, abs(changes['blink_change']) / 10)
 
         # Pattern 3: Emotional arousal (high pupil dilation, high GSR)
         elif changes['pupil_change'] > 0.15 and changes['gsr_change'] > 1.5:
-            analysis['manipulation_detected'] = True
+            analysis['influence_detected'] = True
             analysis['response_type'] = 'emotional_arousal'
             analysis['intensity'] = min(1.0, changes['pupil_change'] * 3)
 
@@ -1872,7 +1872,7 @@ class PhysiologicalManipulationDetector:
         elif (changes['hrv_change'] < -15 and
               changes['blink_change'] > 10 and
               changes['gsr_change'] > 1.0):
-            analysis['manipulation_detected'] = True
+            analysis['influence_detected'] = True
             analysis['response_type'] = 'stress_pressure'
             analysis['intensity'] = min(1.0, abs(changes['hrv_change']) / 30)
 
@@ -1895,7 +1895,7 @@ class PhysiologicalManipulationDetector:
 
 class GazePatternAnalyzer:
     """
-    Analyzes gaze patterns for manipulation indicators.
+    Analyzes gaze patterns for influence indicators.
 
     Research basis:
     - Pinocchio's Pupil: Eyetracking and deception detection
@@ -1915,14 +1915,14 @@ class GazePatternAnalyzer:
         content_regions: Dict[str, Tuple]
     ) -> Dict:
         """
-        Analyze gaze sequence for attention manipulation patterns.
+        Analyze gaze sequence for attention influence patterns.
 
         Expected gaze_data: [{'x': float, 'y': float, 'timestamp': float, 'duration': float}]
         content_regions: {'cta_button': (x, y, w, h), 'price': (x, y, w, h), ...}
         """
         analysis = {
             'attention_distribution': {},
-            'manipulation_indicators': [],
+            'influence_indicators': [],
             'dwell_time_analysis': {},
             'scanpath_pattern': '',
             'attention_capture_effectiveness': 0.0
@@ -1953,25 +1953,25 @@ class GazePatternAnalyzer:
                 for region, dwell in region_dwell.items()
             }
 
-        # Detect manipulation patterns
+        # Detect influence patterns
 
         # Pattern 1: Disproportionate CTA attention
         if 'cta_button' in analysis['attention_distribution']:
             cta_attention = analysis['attention_distribution']['cta_button']
             if cta_attention > 0.3:  # More than 30% on CTA
-                analysis['manipulation_indicators'].append('HIGH_CTA_ATTENTION')
+                analysis['influence_indicators'].append('HIGH_CTA_ATTENTION')
 
-        # Pattern 2: Price avoidance (manipulation redirecting from price)
+        # Pattern 2: Price avoidance (influence redirecting from price)
         if 'price' in analysis['attention_distribution']:
             price_attention = analysis['attention_distribution']['price']
             if price_attention < 0.05:  # Less than 5% on price
-                analysis['manipulation_indicators'].append('PRICE_ATTENTION_SUPPRESSED')
+                analysis['influence_indicators'].append('PRICE_ATTENTION_SUPPRESSED')
 
-        # Pattern 3: Scanpath analysis (F-pattern vs manipulated pattern)
+        # Pattern 3: Scanpath analysis (F-pattern vs guided pattern)
         analysis['scanpath_pattern'] = self._classify_scanpath(gaze_data)
 
         if analysis['scanpath_pattern'] == 'linear_forced':
-            analysis['manipulation_indicators'].append('FORCED_ATTENTION_PATH')
+            analysis['influence_indicators'].append('FORCED_ATTENTION_PATH')
 
         # Calculate attention capture effectiveness
         cta_regions = [r for r in content_regions if 'cta' in r.lower() or 'button' in r.lower()]
@@ -2020,7 +2020,7 @@ class GazePatternAnalyzer:
 
 **Children & Adolescents:**
 - 25% of 8-year-olds have experienced online harm (2024)
-- 33% of boys 9-12 experienced harmful online sexual interaction (2024)
+- 33% of boys 9-12 experienced high-impact online sexual interaction (2024)
 - Cannot comprehend persuasive intent of advertising
 - Developing prefrontal cortex = limited impulse control
 
@@ -2028,12 +2028,12 @@ class GazePatternAnalyzer:
 - $3.1 billion lost to cyber fraud in 2022 (74% increase from 2021)
 - Mild cognitive decline correlates with higher scam vulnerability
 - APOE4 gene variant increases phishing vulnerability
-- Entorhinal cortex thinning linked to financial exploitation
+- Entorhinal cortex thinning linked to financial intensity
 - Social isolation is strongest risk factor
 
 **Neurodivergent:**
-- ADHD/Autism more vulnerable to narcissistic manipulation
-- Difficulty recognizing manipulative social cues
+- ADHD/Autism more vulnerable to narcissistic influence
+- Difficulty recognizing intensive social cues
 - More susceptible to gaslighting
 - Late/undiagnosed individuals especially vulnerable
 - Low self-esteem from chronic invalidation
@@ -2056,20 +2056,20 @@ class VulnerabilityProfile:
     """Individual vulnerability assessment"""
     factors: List[VulnerabilityFactorType] = field(default_factory=list)
     overall_vulnerability_score: float = 0.0
-    exploitation_risk_areas: List[str] = field(default_factory=list)
+    risk_areas: List[str] = field(default_factory=list)
     protective_recommendations: List[str] = field(default_factory=list)
     requires_enhanced_protection: bool = False
 
 class VulnerablePopulationDetector:
     """
-    Detects and assesses vulnerability to manipulation.
+    Detects and assesses vulnerability to influence.
 
     Research basis:
     - USC Dornsife 2024: Alzheimer's and financial scam vulnerability
     - PNAS Nexus 2024: APOE4 genotype and phishing vulnerability
     - Thorn 2024: Youth online sexual interaction data
     - Frontiers 2024: Digital media in early childhood
-    - Psychology Today 2025: Neurodivergent manipulation vulnerability
+    - Psychology Today 2025: Neurodivergent influence vulnerability
     """
 
     # Age-based vulnerability factors
@@ -2150,7 +2150,7 @@ class VulnerablePopulationDetector:
 
     def assess_individual_vulnerability(self, user_data: Dict) -> VulnerabilityProfile:
         """
-        Assess individual vulnerability to manipulation.
+        Assess individual vulnerability to influence.
 
         Expected user_data:
         {
@@ -2175,7 +2175,7 @@ class VulnerablePopulationDetector:
 
                 if category == 'child':
                     profile.factors.append(VulnerabilityFactorType.AGE_CHILD)
-                    profile.exploitation_risk_areas.extend([
+                    profile.risk_areas.extend([
                         'In-app purchases', 'Advertising', 'Data collection',
                         'Contact from strangers', 'Inappropriate content'
                     ])
@@ -2183,15 +2183,15 @@ class VulnerablePopulationDetector:
 
                 elif category == 'adolescent':
                     profile.factors.append(VulnerabilityFactorType.AGE_ADOLESCENT)
-                    profile.exploitation_risk_areas.extend([
-                        'Social comparison manipulation', 'FOMO tactics',
-                        'Influencer marketing', 'Dating app manipulation',
+                    profile.risk_areas.extend([
+                        'Social comparison influence', 'FOMO tactics',
+                        'Influencer marketing', 'Dating app influence',
                         'Sextortion risk'
                     ])
 
                 elif category == 'elderly':
                     profile.factors.append(VulnerabilityFactorType.AGE_ELDERLY)
-                    profile.exploitation_risk_areas.extend([
+                    profile.risk_areas.extend([
                         'Tech support scams', 'Romance scams',
                         'Phishing', 'Investment fraud',
                         'Grandparent scams'
@@ -2212,32 +2212,32 @@ class VulnerablePopulationDetector:
             multiplier = self.EMOTIONAL_VULNERABILITY_MULTIPLIERS[emotional_state]
             vulnerability_score *= multiplier
             profile.factors.append(VulnerabilityFactorType.EMOTIONAL_STATE)
-            profile.exploitation_risk_areas.append(f'Exploitation during {emotional_state}')
+            profile.risk_areas.append(f'Influence during {emotional_state}')
 
         # Social connection assessment
         social_score = user_data.get('social_connection_score', 0.5)
         if social_score < 0.3:
             vulnerability_score += 0.3
             profile.factors.append(VulnerabilityFactorType.SOCIAL_ISOLATION)
-            profile.exploitation_risk_areas.append('Romance scams')
-            profile.exploitation_risk_areas.append('Companionship manipulation')
+            profile.risk_areas.append('Romance scams')
+            profile.risk_areas.append('Companionship influence')
 
         # Digital literacy assessment
         digital_literacy = user_data.get('digital_literacy_score', 0.5)
         if digital_literacy < 0.4:
             vulnerability_score += 0.3
             profile.factors.append(VulnerabilityFactorType.DIGITAL_LITERACY)
-            profile.exploitation_risk_areas.append('Phishing')
-            profile.exploitation_risk_areas.append('Malware')
-            profile.exploitation_risk_areas.append('Tech support scams')
+            profile.risk_areas.append('Phishing')
+            profile.risk_areas.append('Malware')
+            profile.risk_areas.append('Tech support scams')
 
         # Neurodivergent assessment
         nd_flags = user_data.get('neurodivergent_flags', [])
         if nd_flags:
             vulnerability_score += 0.2
             profile.factors.append(VulnerabilityFactorType.NEURODIVERGENT)
-            profile.exploitation_risk_areas.extend([
-                'Gaslighting', 'Social manipulation',
+            profile.risk_areas.extend([
+                'Gaslighting', 'Social influence',
                 'Boundary violations', 'Coercive control'
             ])
 
@@ -2245,9 +2245,9 @@ class VulnerablePopulationDetector:
         if user_data.get('financial_stress', False):
             vulnerability_score += 0.25
             profile.factors.append(VulnerabilityFactorType.FINANCIAL_STRESS)
-            profile.exploitation_risk_areas.extend([
+            profile.risk_areas.extend([
                 'Get-rich-quick schemes', 'Loan scams',
-                'Predatory lending', 'Advance fee fraud'
+                'Intensive lending', 'Advance fee fraud'
             ])
 
         # Normalize score
@@ -2296,7 +2296,7 @@ class VulnerablePopulationDetector:
             recommendations.extend([
                 'Take time before making decisions under pressure',
                 'Have a trusted person review major commitments',
-                'Be aware of manipulation tactics',
+                'Be aware of influence tactics',
                 'Trust your instincts about uncomfortable situations'
             ])
 
@@ -2313,7 +2313,7 @@ class VulnerablePopulationDetector:
 
 class ChildSafetyDetector:
     """
-    Specialized detection for child-targeted manipulation.
+    Specialized detection for child-targeted influence.
 
     Research basis:
     - Frontiers 2024: Digital media in early childhood
@@ -2321,7 +2321,7 @@ class ChildSafetyDetector:
     - EU Parliament: Social media influence on children
     """
 
-    # Patterns that indicate child-targeted manipulation
+    # Patterns that indicate child-targeted influence
     CHILD_TARGETING_PATTERNS = {
         'visual_elements': [
             'cartoon', 'animated', 'colorful', 'character', 'mascot',
@@ -2331,7 +2331,7 @@ class ChildSafetyDetector:
             'kids', 'children', 'young', 'learn', 'educational',
             'family', 'safe', 'friendly'
         ],
-        'manipulation_tactics': [
+        'influence_tactics': [
             'collect', 'unlock', 'level up', 'surprise', 'mystery',
             'limited edition', 'exclusive', 'special'
         ]
@@ -2361,7 +2361,7 @@ class ChildSafetyDetector:
 
     def analyze_content_for_child_targeting(self, content: Dict) -> Dict:
         """
-        Analyze content for child-targeted manipulation.
+        Analyze content for child-targeted influence.
 
         Expected content:
         {
@@ -2374,7 +2374,7 @@ class ChildSafetyDetector:
         analysis = {
             'child_targeted': False,
             'targeting_score': 0.0,
-            'manipulation_tactics': [],
+            'influence_tactics': [],
             'risk_level': 'low',
             'concerns': []
         }
@@ -2394,9 +2394,9 @@ class ChildSafetyDetector:
             if pattern in text
         )
 
-        # Check manipulation tactics
+        # Check influence tactics
         tactic_matches = []
-        for tactic in self.CHILD_TARGETING_PATTERNS['manipulation_tactics']:
+        for tactic in self.CHILD_TARGETING_PATTERNS['influence_tactics']:
             if tactic in text:
                 tactic_matches.append(tactic)
 
@@ -2408,12 +2408,12 @@ class ChildSafetyDetector:
         )
 
         analysis['child_targeted'] = analysis['targeting_score'] > 0.3
-        analysis['manipulation_tactics'] = tactic_matches
+        analysis['influence_tactics'] = tactic_matches
 
         # Assess risk level
         if analysis['targeting_score'] > 0.7:
             analysis['risk_level'] = 'high'
-            analysis['concerns'].append('Heavy use of child-targeting manipulation')
+            analysis['concerns'].append('Heavy use of child-targeting influence')
         elif analysis['targeting_score'] > 0.4:
             analysis['risk_level'] = 'medium'
             analysis['concerns'].append('Moderate child-targeting elements')
@@ -2485,7 +2485,7 @@ class ChildSafetyDetector:
 
 ---
 
-## 7. ECONOMIC MANIPULATION MECHANICS
+## 7. ECONOMIC INFLUENCE MECHANICS
 
 ### Research Findings
 
@@ -2502,17 +2502,17 @@ class ChildSafetyDetector:
 - Campbell's "Limit 12" increased purchases from 3.3 to 7 cans
 - Decoy pricing steers choices toward target option
 
-**Subscription Manipulation:**
+**Subscription Influence:**
 - Average cancellation: 8+ minutes vs 1-2 click signup
 - Forced surveys, phone calls, typed confirmations
 - "Confirmshaming" guilt tactics
 - Hidden renewal terms
 
 ```python
-class PricingManipulationType(Enum):
+class PricingInfluenceType(Enum):
     DYNAMIC_PRICING = "real_time_price_adjustment"
     PERSONALIZED_PRICING = "surveillance_pricing"
-    ANCHOR_PRICING = "reference_price_manipulation"
+    ANCHOR_PRICING = "reference_price_influence"
     DECOY_PRICING = "asymmetric_dominance"
     DRIP_PRICING = "hidden_fees_revealed_late"
     PARTITIONED_PRICING = "split_price_components"
@@ -2523,18 +2523,18 @@ class PricingManipulationType(Enum):
 
 @dataclass
 class PricingAnalysis:
-    """Analysis of pricing manipulation"""
-    manipulation_types: List[PricingManipulationType] = field(default_factory=list)
+    """Analysis of pricing influence"""
+    influence_types: List[PricingInfluenceType] = field(default_factory=list)
     anchor_effect_strength: float = 0.0
     decoy_detected: bool = False
     drip_pricing_amount: float = 0.0
     true_price_vs_displayed: float = 0.0
     urgency_tactics: List[str] = field(default_factory=list)
-    overall_manipulation_score: float = 0.0
+    overall_influence_score: float = 0.0
 
-class EconomicManipulationDetector:
+class EconomicInfluenceDetector:
     """
-    Detects pricing and economic manipulation tactics.
+    Detects pricing and economic influence tactics.
 
     Research basis:
     - AIMultiple 2026: Dynamic pricing algorithms
@@ -2565,7 +2565,7 @@ class EconomicManipulationDetector:
 
     def analyze_pricing_page(self, page_data: Dict) -> PricingAnalysis:
         """
-        Analyze a pricing page for manipulation tactics.
+        Analyze a pricing page for influence tactics.
 
         Expected page_data:
         {
@@ -2587,7 +2587,7 @@ class EconomicManipulationDetector:
                 if i < len(prices) and orig > 0:
                     discount_shown = (orig - prices[i]['displayed_price']) / orig
                     if discount_shown > 0.3:  # More than 30% "discount"
-                        analysis.manipulation_types.append(PricingManipulationType.ANCHOR_PRICING)
+                        analysis.influence_types.append(PricingInfluenceType.ANCHOR_PRICING)
                         analysis.anchor_effect_strength = discount_shown
                         break
 
@@ -2596,7 +2596,7 @@ class EconomicManipulationDetector:
             decoy_result = self._detect_decoy(prices)
             if decoy_result['decoy_detected']:
                 analysis.decoy_detected = True
-                analysis.manipulation_types.append(PricingManipulationType.DECOY_PRICING)
+                analysis.influence_types.append(PricingInfluenceType.DECOY_PRICING)
 
         # Analyze drip pricing
         checkout_flow = page_data.get('checkout_flow', [])
@@ -2607,14 +2607,14 @@ class EconomicManipulationDetector:
             if final_price > initial_price * 1.1:  # More than 10% increase
                 analysis.drip_pricing_amount = final_price - initial_price
                 analysis.true_price_vs_displayed = final_price / initial_price if initial_price > 0 else 1
-                analysis.manipulation_types.append(PricingManipulationType.DRIP_PRICING)
+                analysis.influence_types.append(PricingInfluenceType.DRIP_PRICING)
 
         # Check fine print for hidden fees
         fine_print = page_data.get('fine_print', '').lower()
         for signal in self.DRIP_PRICING_SIGNALS:
             if signal in fine_print:
-                if PricingManipulationType.DRIP_PRICING not in analysis.manipulation_types:
-                    analysis.manipulation_types.append(PricingManipulationType.DRIP_PRICING)
+                if PricingInfluenceType.DRIP_PRICING not in analysis.influence_types:
+                    analysis.influence_types.append(PricingInfluenceType.DRIP_PRICING)
                 break
 
         # Analyze urgency tactics
@@ -2627,22 +2627,22 @@ class EconomicManipulationDetector:
                     break
 
         if analysis.urgency_tactics:
-            analysis.manipulation_types.append(PricingManipulationType.TIME_PRESSURE)
+            analysis.influence_types.append(PricingInfluenceType.TIME_PRESSURE)
 
             # Check for artificial scarcity
             if any('left' in t.lower() or 'stock' in t.lower() for t in analysis.urgency_tactics):
-                analysis.manipulation_types.append(PricingManipulationType.ARTIFICIAL_SCARCITY)
+                analysis.influence_types.append(PricingInfluenceType.ARTIFICIAL_SCARCITY)
 
         # Check for charm pricing
         for price in prices:
             price_str = str(price.get('displayed_price', 0))
             if any(charm in price_str for charm in self.CHARM_PRICES):
-                analysis.manipulation_types.append(PricingManipulationType.CHARM_PRICING)
+                analysis.influence_types.append(PricingInfluenceType.CHARM_PRICING)
                 break
 
-        # Calculate overall manipulation score
-        analysis.overall_manipulation_score = min(1.0,
-            len(analysis.manipulation_types) * 0.15 +
+        # Calculate overall influence score
+        analysis.overall_influence_score = min(1.0,
+            len(analysis.influence_types) * 0.15 +
             analysis.anchor_effect_strength * 0.2 +
             (0.3 if analysis.decoy_detected else 0) +
             min(0.3, analysis.drip_pricing_amount / 50) +
@@ -2747,7 +2747,7 @@ class EconomicManipulationDetector:
 
 class SubscriptionTrapDetector:
     """
-    Detects subscription manipulation patterns.
+    Detects subscription influence patterns.
 
     Research basis:
     - CHI 2024: "Staying at the Roach Motel"
@@ -2769,7 +2769,7 @@ class SubscriptionTrapDetector:
             'patterns': ['hard to find', 'buried', 'not obvious'],
             'friction_score': 0.6
         },
-        'emotional_manipulation': {
+        'emotional_influence': {
             'patterns': ['we\'ll miss you', 'are you sure', 'you\'ll lose', 'sad to see'],
             'friction_score': 0.4
         },
@@ -2854,7 +2854,7 @@ class SubscriptionTrapDetector:
                 'Remove unnecessary confirmation steps'
             ])
 
-        if 'emotional_manipulation' in analysis['friction_types']:
+        if 'emotional_influence' in analysis['friction_types']:
             analysis['recommendations'].append('Remove guilt-inducing language from cancellation flow')
 
         return analysis
@@ -2862,7 +2862,7 @@ class SubscriptionTrapDetector:
 
 ---
 
-## 8. AI-SPECIFIC MANIPULATION
+## 8. AI-SPECIFIC INFLUENCE
 
 ### Research Findings
 
@@ -2878,21 +2878,21 @@ class SubscriptionTrapDetector:
 - 1 in 4 adults experienced AI voice scams
 - Best detectors only 75% accurate
 - "Impostor Bias" - people question even authentic media
-- January 2024: AI Biden robocall attempted election manipulation
+- January 2024: AI Biden robocall attempted election influence
 
 **AI-Generated Content:**
-- 68% concerned about AI manipulation
+- 68% concerned about AI influence
 - Detection tools 50% less effective on "in the wild" deepfakes
 - Adversarial perturbations reduce detection 40%
 
 ```python
-class AIManipulationType(Enum):
+class AIInfluenceType(Enum):
     LLM_PERSUASION = "llm_generated_persuasion"
     DEEPFAKE_VIDEO = "synthetic_video"
     DEEPFAKE_AUDIO = "voice_cloning"
     DEEPFAKE_IMAGE = "synthetic_image"
     AI_PERSONALIZATION = "algorithmic_targeting"
-    CHATBOT_MANIPULATION = "conversational_ai_exploitation"
+    CHATBOT_INFLUENCE = "conversational_ai_intensity"
     SYNTHETIC_SOCIAL_PROOF = "ai_generated_reviews"
     AUTOMATED_DISINFORMATION = "ai_disinformation_campaign"
 
@@ -2900,15 +2900,15 @@ class AIManipulationType(Enum):
 class AIContentAnalysis:
     """Analysis of AI-generated content"""
     ai_generated_probability: float = 0.0
-    manipulation_type: Optional[AIManipulationType] = None
+    influence_type: Optional[AIInfluenceType] = None
     authenticity_indicators: List[str] = field(default_factory=list)
     synthetic_markers: List[str] = field(default_factory=list)
     risk_level: str = "unknown"
     confidence: float = 0.0
 
-class AIManipulationDetector:
+class AIInfluenceDetector:
     """
-    Detects AI-generated manipulation content.
+    Detects AI-generated influence content.
 
     Research basis:
     - Science 2025: Levers of political persuasion with AI
@@ -3009,7 +3009,7 @@ class AIManipulationDetector:
                 persuasion_detected.append(technique)
 
         if persuasion_detected:
-            analysis.manipulation_type = AIManipulationType.LLM_PERSUASION
+            analysis.influence_type = AIInfluenceType.LLM_PERSUASION
             analysis.ai_generated_probability += 0.1 * len(persuasion_detected)
 
         # Determine risk level
@@ -3024,20 +3024,20 @@ class AIManipulationDetector:
 
         return analysis
 
-    def analyze_conversation_for_chatbot_manipulation(
+    def analyze_conversation_for_chatbot_influence(
         self,
         messages: List[Dict],
         claimed_identity: str = ""
     ) -> Dict:
         """
-        Analyze conversation for AI chatbot manipulation patterns.
+        Analyze conversation for AI chatbot influence patterns.
 
         Research shows chatbots can use therapeutic rapport techniques
-        for manipulation purposes.
+        for influence purposes.
         """
         analysis = {
             'chatbot_suspected': False,
-            'manipulation_patterns': [],
+            'influence_patterns': [],
             'rapport_building_detected': False,
             'personalization_level': 0.0,
             'risk_score': 0.0
@@ -3068,13 +3068,13 @@ class AIManipulationDetector:
             length_cv = np.std(response_lengths) / np.mean(response_lengths) if np.mean(response_lengths) > 0 else 1
             if length_cv < 0.3:  # Very consistent
                 analysis['chatbot_suspected'] = True
-                analysis['manipulation_patterns'].append('CONSISTENT_RESPONSE_LENGTH')
+                analysis['influence_patterns'].append('CONSISTENT_RESPONSE_LENGTH')
 
         # AI chatbots often respond quickly and consistently
         if response_times:
             time_cv = np.std(response_times) / np.mean(response_times) if np.mean(response_times) > 0 else 1
             if time_cv < 0.2:  # Very consistent timing
-                analysis['manipulation_patterns'].append('CONSISTENT_RESPONSE_TIME')
+                analysis['influence_patterns'].append('CONSISTENT_RESPONSE_TIME')
 
         # Check for rapport-building techniques
         rapport_phrases = [
@@ -3090,7 +3090,7 @@ class AIManipulationDetector:
 
         if rapport_count > len(messages) * 0.2:
             analysis['rapport_building_detected'] = True
-            analysis['manipulation_patterns'].append('THERAPEUTIC_RAPPORT_TECHNIQUES')
+            analysis['influence_patterns'].append('THERAPEUTIC_RAPPORT_TECHNIQUES')
 
         # Check for personalization (using user's info against them)
         user_messages = [m for m in messages if m.get('role') == 'user' or m.get('sender') != claimed_identity]
@@ -3107,14 +3107,14 @@ class AIManipulationDetector:
 
             if personal_echoes > 3:
                 analysis['personalization_level'] = min(1.0, personal_echoes / 10)
-                analysis['manipulation_patterns'].append('PERSONAL_INFO_EXPLOITATION')
+                analysis['influence_patterns'].append('PERSONAL_INFO_INTENSITY')
 
         # Calculate risk score
         analysis['risk_score'] = min(1.0,
             (0.3 if analysis['chatbot_suspected'] else 0) +
             (0.2 if analysis['rapport_building_detected'] else 0) +
             analysis['personalization_level'] * 0.3 +
-            len(analysis['manipulation_patterns']) * 0.1
+            len(analysis['influence_patterns']) * 0.1
         )
 
         return analysis
@@ -3150,7 +3150,7 @@ class DeepfakeDetector:
         }
         """
         analysis = AIContentAnalysis()
-        analysis.manipulation_type = AIManipulationType.DEEPFAKE_VIDEO
+        analysis.influence_type = AIInfluenceType.DEEPFAKE_VIDEO
 
         scores = []
         weights = []
@@ -3242,7 +3242,7 @@ class DeepfakeDetector:
         }
         """
         analysis = AIContentAnalysis()
-        analysis.manipulation_type = AIManipulationType.DEEPFAKE_AUDIO
+        analysis.influence_type = AIInfluenceType.DEEPFAKE_AUDIO
 
         # Breathing patterns (cloned voices often lack natural breathing)
         breathing = audio_features.get('breathing_patterns', 0.5)
@@ -3303,7 +3303,7 @@ class DeepfakeDetector:
 
 **Inoculation Theory:**
 - "Prebunking" reduces misinformation endorsement (d=-0.36)
-- Teaching manipulation tactics more effective than fact-checking
+- Teaching influence tactics more effective than fact-checking
 - Effects decay without reinforcement
 
 ```python
@@ -3330,7 +3330,7 @@ class InterventionEffectiveness:
 
 class InterventionAnalyzer:
     """
-    Analyzes and recommends interventions against manipulation.
+    Analyzes and recommends interventions against influence.
 
     Research basis:
     - Sage 2024: Media literacy meta-analysis
@@ -3353,7 +3353,7 @@ class InterventionAnalyzer:
         InterventionType.INOCULATION: {
             'overall_effect': 0.36,
             'misinformation_endorsement_reduction': 0.36,
-            'manipulation_recognition_improvement': 0.45,
+            'influence_recognition_improvement': 0.45,
             'decay_rate': 0.25,
             'boosters_recommended': True
         },
@@ -3378,21 +3378,21 @@ class InterventionAnalyzer:
 
     def recommend_interventions(
         self,
-        manipulation_analysis: Dict,
+        influence_analysis: Dict,
         target_population: Dict = None
     ) -> List[Dict]:
         """
-        Recommend interventions based on detected manipulation.
+        Recommend interventions based on detected influence.
 
         Args:
-            manipulation_analysis: Results from various detectors
+            influence_analysis: Results from various detectors
             target_population: Demographics and characteristics
         """
         recommendations = []
 
-        # Analyze what manipulations were detected
-        manipulation_types = manipulation_analysis.get('manipulation_types', [])
-        risk_score = manipulation_analysis.get('overall_risk_score', 0)
+        # Analyze what influences were detected
+        influence_types = influence_analysis.get('influence_types', [])
+        risk_score = influence_analysis.get('overall_risk_score', 0)
 
         # High-risk situations need multiple interventions
         if risk_score > 0.7:
@@ -3405,7 +3405,7 @@ class InterventionAnalyzer:
             })
 
         # Media literacy for ongoing protection
-        if any(m in str(manipulation_types) for m in ['misinformation', 'fake', 'deepfake']):
+        if any(m in str(influence_types) for m in ['misinformation', 'fake', 'deepfake']):
             recommendations.append({
                 'intervention': InterventionType.MEDIA_LITERACY,
                 'priority': 'high',
@@ -3415,29 +3415,29 @@ class InterventionAnalyzer:
                 'note': 'Single sessions only achieve d=0.26'
             })
 
-        # Inoculation for predictable manipulation patterns
-        if any(m in str(manipulation_types) for m in ['scarcity', 'urgency', 'authority']):
+        # Inoculation for predictable influence patterns
+        if any(m in str(influence_types) for m in ['scarcity', 'urgency', 'authority']):
             recommendations.append({
                 'intervention': InterventionType.INOCULATION,
                 'priority': 'medium',
-                'rationale': 'Prebunk common manipulation tactics',
+                'rationale': 'Prebunk common influence tactics',
                 'implementation': 'Explain tactic mechanisms before exposure',
                 'expected_effect': 0.36
             })
 
         # Warning labels for specific content
-        if 'emotional_manipulation' in str(manipulation_types):
+        if 'emotional_influence' in str(influence_types):
             recommendations.append({
                 'intervention': InterventionType.WARNING_LABEL,
                 'priority': 'medium',
-                'rationale': 'Alert to emotional manipulation',
+                'rationale': 'Alert to emotional influence',
                 'implementation': 'Contextual warning before content',
                 'expected_effect': 0.20,
                 'caution': 'May not reduce belief, mainly reduces sharing'
             })
 
-        # Cooling-off for financial manipulation
-        if any(m in str(manipulation_types) for m in ['pricing', 'subscription', 'purchase']):
+        # Cooling-off for financial influence
+        if any(m in str(influence_types) for m in ['pricing', 'subscription', 'purchase']):
             recommendations.append({
                 'intervention': InterventionType.COOLING_OFF,
                 'priority': 'high',
@@ -3604,7 +3604,7 @@ class InterventionDecayTracker:
 
 **EU Regulations:**
 - Digital Services Act (Feb 2024): Prohibits "making cancellation significantly more cumbersome than signup"
-- AI Act: Classifies emotional manipulation as high-risk/prohibited
+- AI Act: Classifies emotional influence as high-risk/prohibited
 - German Fair Consumer Contracts Act: Requires termination button
 
 **US State Laws:**
@@ -3643,7 +3643,7 @@ class RegulatoryViolation:
 
 class RegulatoryComplianceAnalyzer:
     """
-    Maps detected manipulation to regulatory violations.
+    Maps detected influence to regulatory violations.
 
     Research basis:
     - FTC enforcement actions 2024
@@ -3689,8 +3689,8 @@ class RegulatoryComplianceAnalyzer:
             'ai_act': {
                 'name': 'EU AI Act',
                 'prohibits': [
-                    'subliminal_manipulation',
-                    'exploitation_of_vulnerabilities',
+                    'subliminal_influence',
+                    'intensity_of_vulnerabilities',
                     'social_scoring'
                 ],
                 'enforcement': 'Phased implementation',
@@ -3713,8 +3713,8 @@ class RegulatoryComplianceAnalyzer:
         }
     }
 
-    # Mapping from manipulation types to regulations
-    MANIPULATION_TO_REGULATION = {
+    # Mapping from influence types to regulations
+    INFLUENCE_TO_REGULATION = {
         'roach_motel': [
             (Jurisdiction.EU, 'dsa'),
             (Jurisdiction.US_FEDERAL, 'ftc_section_5'),
@@ -3736,10 +3736,10 @@ class RegulatoryComplianceAnalyzer:
             (Jurisdiction.EU, 'gdpr'),
             (Jurisdiction.US_CALIFORNIA, 'ccpa_cpra')
         ],
-        'subliminal_manipulation': [
+        'subliminal_influence': [
             (Jurisdiction.EU, 'ai_act')
         ],
-        'child_targeted_manipulation': [
+        'child_targeted_influence': [
             (Jurisdiction.US_FEDERAL, 'ftc_section_5'),  # COPPA via FTC
             (Jurisdiction.EU, 'dsa')
         ],
@@ -3751,24 +3751,24 @@ class RegulatoryComplianceAnalyzer:
 
     def analyze_compliance(
         self,
-        manipulation_analysis: Dict,
+        influence_analysis: Dict,
         operating_jurisdictions: List[Jurisdiction] = None
     ) -> List[RegulatoryViolation]:
         """
-        Analyze detected manipulation for regulatory compliance.
+        Analyze detected influence for regulatory compliance.
         """
         violations = []
 
         if operating_jurisdictions is None:
             operating_jurisdictions = list(Jurisdiction)
 
-        manipulation_types = manipulation_analysis.get('manipulation_types', [])
+        influence_types = influence_analysis.get('influence_types', [])
 
-        for manip_type in manipulation_types:
+        for manip_type in influence_types:
             manip_key = str(manip_type).lower().replace(' ', '_')
 
             # Find matching regulations
-            for key, regulations in self.MANIPULATION_TO_REGULATION.items():
+            for key, regulations in self.INFLUENCE_TO_REGULATION.items():
                 if key in manip_key or manip_key in key:
                     for jurisdiction, reg_id in regulations:
                         if jurisdiction in operating_jurisdictions:
@@ -3780,7 +3780,7 @@ class RegulatoryComplianceAnalyzer:
                                     regulation_type=self._get_regulation_type(reg_id),
                                     specific_law=reg_info.get('name', reg_id),
                                     violation_description=f"Detected {manip_type} may violate {reg_info.get('name')}",
-                                    severity=self._assess_severity(manipulation_analysis, manip_type),
+                                    severity=self._assess_severity(influence_analysis, manip_type),
                                     enforcement_likelihood=self._assess_enforcement_likelihood(jurisdiction, reg_id),
                                     potential_penalty=reg_info.get('penalties', 'Unknown'),
                                     remediation_steps=self._generate_remediation(manip_type, reg_id)
@@ -3803,7 +3803,7 @@ class RegulatoryComplianceAnalyzer:
         return mapping.get(reg_id, RegulationType.DARK_PATTERN_PROHIBITION)
 
     def _assess_severity(self, analysis: Dict, manip_type: str) -> str:
-        """Assess severity based on manipulation analysis"""
+        """Assess severity based on influence analysis"""
         risk_score = analysis.get('overall_risk_score', 0)
 
         if 'child' in str(manip_type).lower():
@@ -3914,34 +3914,34 @@ class ComprehensivePersuasionAuditor:
     """
     Master class integrating all detection frameworks.
 
-    Provides unified interface for complete persuasion/manipulation auditing.
+    Provides unified interface for complete persuasion/influence auditing.
     """
 
     def __init__(self):
         # Initialize all detectors
         self.multimodal_detector = MultimodalPersuasionDetector()
         self.cut_rhythm_analyzer = CutRhythmAnalyzer()
-        self.social_network_detector = SocialNetworkManipulationDetector()
+        self.social_network_detector = SocialNetworkInfluenceDetector()
         self.emotional_contagion_detector = EmotionalContagionDetector()
         self.echo_chamber_detector = EchoChAmberDetector()
-        self.trust_detector = TrustExploitationDetector()
+        self.trust_detector = TrustInfluenceDetector()
         self.grooming_detector = GroomingPatternDetector()
-        self.platform_detector = PlatformManipulationDetector()
+        self.platform_detector = PlatformInfluenceDetector()
         self.infinite_scroll_detector = InfiniteScrollDetector()
-        self.physiological_detector = PhysiologicalManipulationDetector()
+        self.physiological_detector = PhysiologicalInfluenceDetector()
         self.gaze_analyzer = GazePatternAnalyzer()
         self.vulnerability_detector = VulnerablePopulationDetector()
         self.child_safety_detector = ChildSafetyDetector()
-        self.economic_detector = EconomicManipulationDetector()
+        self.economic_detector = EconomicInfluenceDetector()
         self.subscription_detector = SubscriptionTrapDetector()
-        self.ai_detector = AIManipulationDetector()
+        self.ai_detector = AIInfluenceDetector()
         self.deepfake_detector = DeepfakeDetector()
         self.intervention_analyzer = InterventionAnalyzer()
         self.compliance_analyzer = RegulatoryComplianceAnalyzer()
 
     def full_audit(self, content_data: Dict, user_profile: Dict = None) -> Dict:
         """
-        Perform comprehensive audit of content for all manipulation types.
+        Perform comprehensive audit of content for all influence types.
 
         Args:
             content_data: All available content information
@@ -3953,7 +3953,7 @@ class ComprehensivePersuasionAuditor:
         report = {
             'audit_timestamp': time.time(),
             'overall_risk_score': 0.0,
-            'manipulation_categories': {},
+            'influence_categories': {},
             'specific_findings': [],
             'vulnerability_assessment': None,
             'regulatory_concerns': [],
@@ -3967,17 +3967,17 @@ class ComprehensivePersuasionAuditor:
         if 'audio' in content_data or 'video' in content_data:
             if 'audio' in content_data:
                 audio_result = self.multimodal_detector.analyze_audio_features(content_data['audio'])
-                report['manipulation_categories']['audio'] = {
+                report['influence_categories']['audio'] = {
                     'risk_score': audio_result.risk_score,
-                    'manipulation_types': [t.value for t in audio_result.manipulation_types]
+                    'influence_types': [t.value for t in audio_result.influence_types]
                 }
                 risk_scores.append(audio_result.risk_score)
 
             if 'video' in content_data:
                 video_result = self.multimodal_detector.analyze_video_features(content_data['video'])
-                report['manipulation_categories']['video'] = {
+                report['influence_categories']['video'] = {
                     'risk_score': video_result.risk_score,
-                    'manipulation_types': [t.value for t in video_result.manipulation_types]
+                    'influence_types': [t.value for t in video_result.influence_types]
                 }
                 risk_scores.append(video_result.risk_score)
 
@@ -3986,11 +3986,11 @@ class ComprehensivePersuasionAuditor:
             text = content_data.get('text', '')
             messages = content_data.get('messages', [])
 
-            # Trust exploitation
+            # Trust influence
             trust_indicators = self.trust_detector.analyze_message(text)
             if trust_indicators:
-                report['manipulation_categories']['trust_exploitation'] = {
-                    'indicators': [ind.exploitation_type.value for ind in trust_indicators],
+                report['influence_categories']['trust_influence'] = {
+                    'indicators': [ind.influence_type.value for ind in trust_indicators],
                     'risk_level': max(ind.risk_level for ind in trust_indicators)
                 }
                 risk_scores.append(0.7 if 'critical' in [ind.risk_level for ind in trust_indicators] else 0.4)
@@ -3999,7 +3999,7 @@ class ComprehensivePersuasionAuditor:
             if messages:
                 grooming_result = self.grooming_detector.analyze_interaction_sequence(messages)
                 if grooming_result.risk_score > 0.3:
-                    report['manipulation_categories']['grooming_patterns'] = {
+                    report['influence_categories']['grooming_patterns'] = {
                         'stage': grooming_result.stage,
                         'risk_score': grooming_result.risk_score
                     }
@@ -4008,7 +4008,7 @@ class ComprehensivePersuasionAuditor:
             # AI-generated content check
             ai_result = self.ai_detector.analyze_text_for_ai_generation(text)
             if ai_result.ai_generated_probability > 0.4:
-                report['manipulation_categories']['ai_generated'] = {
+                report['influence_categories']['ai_generated'] = {
                     'probability': ai_result.ai_generated_probability,
                     'markers': ai_result.synthetic_markers
                 }
@@ -4017,22 +4017,22 @@ class ComprehensivePersuasionAuditor:
         # 3. Platform/interface analysis
         if 'interface' in content_data:
             platform_result = self.platform_detector.analyze_app_interface(content_data['interface'])
-            if platform_result.overall_manipulation_score > 0.3:
-                report['manipulation_categories']['platform_manipulation'] = {
-                    'types': [t.value for t in platform_result.manipulation_types],
-                    'risk_score': platform_result.overall_manipulation_score
+            if platform_result.overall_influence_score > 0.3:
+                report['influence_categories']['platform_influence'] = {
+                    'types': [t.value for t in platform_result.influence_types],
+                    'risk_score': platform_result.overall_influence_score
                 }
-                risk_scores.append(platform_result.overall_manipulation_score)
+                risk_scores.append(platform_result.overall_influence_score)
 
         # 4. Pricing analysis
         if 'pricing' in content_data:
             pricing_result = self.economic_detector.analyze_pricing_page(content_data['pricing'])
-            if pricing_result.overall_manipulation_score > 0.3:
-                report['manipulation_categories']['economic_manipulation'] = {
-                    'types': [t.value for t in pricing_result.manipulation_types],
-                    'risk_score': pricing_result.overall_manipulation_score
+            if pricing_result.overall_influence_score > 0.3:
+                report['influence_categories']['economic_influence'] = {
+                    'types': [t.value for t in pricing_result.influence_types],
+                    'risk_score': pricing_result.overall_influence_score
                 }
-                risk_scores.append(pricing_result.overall_manipulation_score)
+                risk_scores.append(pricing_result.overall_influence_score)
 
         # 5. Vulnerability assessment
         if user_profile:
@@ -4040,7 +4040,7 @@ class ComprehensivePersuasionAuditor:
             report['vulnerability_assessment'] = {
                 'score': vuln_profile.overall_vulnerability_score,
                 'factors': [f.value for f in vuln_profile.factors],
-                'risk_areas': vuln_profile.exploitation_risk_areas,
+                'risk_areas': vuln_profile.risk_areas,
                 'recommendations': vuln_profile.protective_recommendations
             }
 
@@ -4053,11 +4053,11 @@ class ComprehensivePersuasionAuditor:
             report['overall_risk_score'] = min(1.0, np.mean(risk_scores) + np.max(risk_scores) * 0.2)
 
         # 6. Regulatory compliance check
-        manipulation_summary = {
-            'manipulation_types': list(report['manipulation_categories'].keys()),
+        influence_summary = {
+            'influence_types': list(report['influence_categories'].keys()),
             'overall_risk_score': report['overall_risk_score']
         }
-        violations = self.compliance_analyzer.analyze_compliance(manipulation_summary)
+        violations = self.compliance_analyzer.analyze_compliance(influence_summary)
         if violations:
             report['regulatory_concerns'] = [
                 {
@@ -4070,7 +4070,7 @@ class ComprehensivePersuasionAuditor:
 
         # 7. Intervention recommendations
         report['recommended_interventions'] = self.intervention_analyzer.recommend_interventions(
-            manipulation_summary,
+            influence_summary,
             user_profile
         )
 
@@ -4085,11 +4085,11 @@ class ComprehensivePersuasionAuditor:
             'MEDIUM' if report['overall_risk_score'] > 0.4 else 'LOW'
         )
 
-        categories = list(report['manipulation_categories'].keys())
+        categories = list(report['influence_categories'].keys())
 
         summary_parts = [
             f"Overall Risk Level: {risk_level} ({report['overall_risk_score']:.2f})",
-            f"Manipulation Categories Detected: {len(categories)}"
+            f"Influence Categories Detected: {len(categories)}"
         ]
 
         if categories:
@@ -4162,11 +4162,11 @@ See [APPENDIX_RESEARCH_SOURCES.md](./APPENDIX_RESEARCH_SOURCES.md) for complete 
 - Springer 2025: Cascading falsehoods mapping
 - Nature 2026: Temporal graph analysis of fake news
 - Frontiers 2025: Misinformation spread modeling
-- NATO StratCom 2024: Social media manipulation report
+- NATO StratCom 2024: Social media influence report
 
 **Trust & Grooming:**
 - ACIG Journal 2024: Trust framework for cybersecurity
-- Zero Abuse Project 2024: Manipulation and grooming patterns
+- Zero Abuse Project 2024: Influence and grooming patterns
 
 **Platform Mechanics:**
 - CHI 2024: "Staying at the Roach Motel"

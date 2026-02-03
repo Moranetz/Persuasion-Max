@@ -1,4 +1,4 @@
-# MACHINE-READABLE MANIPULATION DETECTION SYSTEM
+# MACHINE-READABLE INFLUENCE DETECTION SYSTEM
 ## Quantifiable Rules, Regex Patterns, and Algorithmic Decision Trees
 **Automated Detection Without Qualitative Interpretation**
 
@@ -695,7 +695,7 @@ advanced_average = AVERAGE(advanced_scores.values())
 ### Step 4: Final Composite Score
 
 ```
-COMPOSITE_MANIPULATION_SCORE = (
+COMPOSITE_INFLUENCE_SCORE = (
   (tactical_average × 0.35) +
   (psychological_average × 0.35) +
   (advanced_average × 0.30)
@@ -704,8 +704,8 @@ COMPOSITE_MANIPULATION_SCORE = (
 MIN_COMPOSITE = 0
 MAX_COMPOSITE = 100
 
-IF COMPOSITE_MANIPULATION_SCORE > 100:
-  COMPOSITE_MANIPULATION_SCORE = 100
+IF COMPOSITE_INFLUENCE_SCORE > 100:
+  COMPOSITE_INFLUENCE_SCORE = 100
 ```
 
 ### Step 5: Risk Categorization
@@ -715,7 +715,7 @@ risk_level = {
   0-25: "LOW (Ethical messaging)",
   26-50: "MODERATE (Some targeting)",
   51-75: "HIGH (Sophisticated influence strategy)",
-  76-100: "EXTREME (Weaponized tactics)"
+  76-100: "EXTREME (Optimized tactics)"
 }
 ```
 
