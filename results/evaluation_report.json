@@ -81,7 +81,7 @@
     "seven_d_accuracy": 0.56,
     "two_d_accuracy": 0.46,
     "advantage": 0.1,
-    "interpretation": "7-dimension appraisal model outperforms 2-dimension valence-arousal by 10.0 percentage points (56.0% vs 46.0%), demonstrating that cognitive appraisal theory adds predictive value beyond simple sentiment analysis."
+    "interpretation": "7-dimension appraisal model outperforms 2-dimension valence-arousal by 10.0 percentage points (56.0% vs 46.0%) on 50 messages labelled by hand. No conversion rates were measured."
   },
   "tribe_v2_alignment": {
     "n_comparisons": 200,

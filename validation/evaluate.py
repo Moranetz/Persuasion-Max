@@ -191,8 +191,8 @@ def run_full_evaluation(mode="heuristic", marker_path=None, anthropic_api_key=No
             "advantage": round(seven_d_advantage, 4),
             "interpretation": (
                 "7-dimension appraisal model outperforms 2-dimension valence-arousal by "
-                "%.1f percentage points (%.1f%% vs %.1f%%), demonstrating that cognitive "
-                "appraisal theory adds predictive value beyond simple sentiment analysis."
+                "%.1f percentage points (%.1f%% vs %.1f%%) on 50 messages labelled by hand. "
+                "No conversion rates were measured."
                 % (seven_d_advantage * 100, circuit_accuracy * 100, two_d_accuracy * 100)
             ),
         },
@@ -207,6 +207,7 @@ def generate_markdown(report):
     """Generate a markdown summary table from the report."""
     lines = []
     lines.append("# Validation Results\n")
+    lines.append("50 messages sorted into good and bad by hand. No conversion rates were measured.\n")
     lines.append("## Summary\n")
     lines.append("| Metric | Value |")
     lines.append("|--------|-------|")

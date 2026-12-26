@@ -54,3 +54,11 @@ def test_soft_rejection_translation_does_not_pathologize():
     assert "my value" in interpretation.what_this_does_not_prove.lower()
     assert "distance is being created" in interpretation.distancing_read
     assert "not cornering" in interpretation.autonomy_protection
+
+
+if __name__ == "__main__":
+    for name, test in list(globals().items()):
+        if name.startswith("test_") and callable(test):
+            test()
+            print("  PASS: %s" % name)
+    print("ALL TESTS PASSED")

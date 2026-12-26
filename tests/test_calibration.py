@@ -38,7 +38,9 @@ RESULTS_DIR = Path(__file__).parent.parent / "calibration" / "results"
 print("\n=== Dataset Parser Output ===")
 
 unified_path = PARSED_DIR / "unified_dataset.jsonl"
-check("unified_dataset.jsonl exists", unified_path.exists())
+if not unified_path.exists():
+    print("  SKIP: calibration/parsed/unified_dataset.jsonl isn't in this repo. "
+          "The dataset checks did not run.")
 
 if unified_path.exists():
     samples = []

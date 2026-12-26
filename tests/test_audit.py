@@ -126,7 +126,7 @@ check("ablation_report.md exists", ablation_md.exists())
 
 
 # ═══════════════════════════════════════════════════════════════════════════════
-# 4. README is paper-shaped
+# 4. README covers how it works, how to run it, and its limits
 # ═══════════════════════════════════════════════════════════════════════════════
 print("\n=== README ===")
 
@@ -135,10 +135,7 @@ check("README.md exists", readme_path.exists())
 
 if readme_path.exists():
     content = readme_path.read_text()
-    check("README >2000 words", len(content.split()) > 2000,
-          "words=%d" % len(content.split()))
-
-    sections = ["Abstract", "Architecture", "Related Work", "Running",
+    sections = ["Architecture", "Running",
                 "Honest Limitations", "References"]
     for section in sections:
         check("README has '%s' section" % section,

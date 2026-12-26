@@ -10,6 +10,9 @@ Unified from:
     - Persuasion-Max auditor: 22 detection categories
 
 Single source of truth. Every game imports from here.
+
+The brain regions named here are labels from the project's model. Nobody measured
+a brain, and the labels are not evidence that a technique works.
 """
 
 from dataclasses import dataclass, asdict
@@ -71,9 +74,9 @@ MASTER_TECHNIQUES: dict[str, Technique] = {
         name="Mirroring",
         category="rapport",
         description="Repeat the last 1-3 words someone said. Triggers elaboration without asking.",
-        mechanism="Mimicry activates mirror neurons. The other person feels synchronized, "
-                  "which triggers oxytocin release and approach behavior.",
-        neural_basis="Mirror neuron system → oxytocin → approach circuit",
+        mechanism="Repeating a few words shows you heard them and invites them to go on. "
+                  "Studies of mimicry are mixed, and the effects found are small.",
+        neural_basis=None,
         effectiveness="A",
         risk_level=0.05,
         detection_markers=["they kept repeating my words", "I kept talking without being asked"],
@@ -163,10 +166,10 @@ MASTER_TECHNIQUES: dict[str, Technique] = {
         name="Pacing & Leading",
         category="rapport",
         description="Match their current state (pace), then gradually shift to your desired state (lead).",
-        mechanism="Pacing builds rapport through synchronization (mirror neuron activation). "
-                  "Once rapport is established, the target follows the lead unconsciously.",
-        neural_basis="Mirror neurons (pacing) → oxytocin bond → vmPFC trust → following behavior",
-        effectiveness="S",
+        mechanism="Matching someone can make a conversation easier. A 2026 search found no study "
+                  "showing that they then follow your lead.",
+        neural_basis=None,
+        effectiveness="C",
         risk_level=0.15,
         detection_markers=["they matched my energy first", "then I started matching theirs"],
         combos_with=["mirroring", "labeling", "embedded_commands"],
@@ -178,10 +181,10 @@ MASTER_TECHNIQUES: dict[str, Technique] = {
         name="Embedded Commands",
         category="framing",
         description="Hide a directive inside a larger sentence. 'I'd love for you to find us a spot.'",
-        mechanism="The conscious mind processes the polite wrapper while the command "
-                  "registers at a preconscious level, priming motor preparation.",
-        neural_basis="Premotor cortex activation from action verbs embedded in non-directive syntax",
-        effectiveness="B",
+        mechanism="Popular claim, never directly tested. Research on indirect suggestion found no "
+                  "advantage over asking plainly. Kept so people can recognize it.",
+        neural_basis=None,
+        effectiveness="D",
         risk_level=0.3,
         detection_markers=["the sentence had a command hidden in it"],
         combos_with=["presupposition", "pacing_leading"],

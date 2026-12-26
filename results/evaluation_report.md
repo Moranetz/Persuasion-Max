@@ -1,5 +1,7 @@
 # Validation Results
 
+50 messages sorted into good and bad by hand. No conversion rates were measured.
+
 ## Summary
 
 | Metric | Value |
@@ -38,4 +40,4 @@
 
 ## 7-Dimension vs 2-Dimension Benchmark
 
-7-dimension appraisal model outperforms 2-dimension valence-arousal by 10.0 percentage points (56.0% vs 46.0%), demonstrating that cognitive appraisal theory adds predictive value beyond simple sentiment analysis.
+7-dimension appraisal model outperforms 2-dimension valence-arousal by 10.0 percentage points (56.0% vs 46.0%) on 50 messages labelled by hand. No conversion rates were measured.

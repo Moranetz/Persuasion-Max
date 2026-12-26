@@ -19,11 +19,18 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from core.limbic_cascade import LimbicCascade
+from core.signal import has_signal
 from core.ux_patterns import UXPatternLibrary
 
 
 def cmd_analyze(args):
     cascade = LimbicCascade(extraction_mode=args.mode)
+    if args.mode == "heuristic" and not has_signal(args.text):
+        if args.json:
+            print(json.dumps({"signal": "insufficient", "text": args.text}, indent=2))
+        else:
+            print("Insufficient signal: apart from \"you\", none of the words this mode looks for appear in the message, so there is no score.")
+        return
     result = cascade.analyze(
         args.text,
         context=args.context,
@@ -125,7 +132,7 @@ def cmd_patterns(args):
     for p in patterns:
         icon = "+" if p.outcome == "success" else "-"
         print(f"  [{icon}] {p.product}: {p.description}")
-        print(f"      Circuit: {p.circuit} | {p.circuit_detail}")
+        print(f"      Model label (no brain was measured): {p.circuit} | {p.circuit_detail}")
         print(f"      Mechanism: {p.mechanism[:120]}")
         print()
 
