@@ -263,7 +263,7 @@ class OptimizationEngine:
                 payload = json.dumps({
                     "model": "claude-sonnet-5-5",
                     "max_tokens": 1500,
-                    "thinking": {"type": "disabled"},
+                    "thinking": {"type": "between_tools"},
                     "system": system_prompt,
                     "messages": [{"role": "user", "content": user_msg}],
                 }).encode()

@@ -320,7 +320,7 @@ class AppraisalExtractor:
         payload = json.dumps({
             "model": self.claude_model,
             "max_tokens": 200,
-            "thinking": {"type": "disabled"},
+            "thinking": {"type": "between_tools"},
             "system": CLAUDE_SYSTEM_PROMPT,
             "messages": [{"role": "user", "content": user_msg}],
         }).encode()
