@@ -136,7 +136,7 @@ check("README.md exists", readme_path.exists())
 if readme_path.exists():
     content = readme_path.read_text()
     sections = ["Architecture", "Running",
-                "Honest Limitations", "References"]
+                "Limits", "References"]
     for section in sections:
         check("README has '%s' section" % section,
               section in content or section.lower() in content.lower())

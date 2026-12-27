@@ -1,6 +1,12 @@
 # Persuasion-Max
 
-Paste in a line of copy and it guesses how a reader will take it: whether they'll go along with it, put it off or push back, and which part of the message is weakest.
+It's easy to build a rule into a model and then discover it as a finding.
+
+This one reads a line of copy and guesses whether someone will go along with it, put it off or push back. At one point it said the same line could land 21.8 points differently depending on the reader's personality. I published that. The difference came from personality rules I'd typed in myself, and with the rules switched off it disappeared.
+
+What's left is modest. In a hotel booking game with real players, the wording predicted their choices slightly better than chance, at 0.634 where 0.5 is a coin flip. Adding 40 named persuasion techniques didn't help. Of the 302 weights inside, 113 are guesses and five were set from data.
+
+So the useful part may be the paper trail. Every weight is listed with where it came from, and the correction sits at the top of the original write-up. It has never been tested on a real sale.
 
 ## Running it
 
@@ -14,19 +20,16 @@ It scores the wording, turns that into seven judgments a reader might make (is t
 
 ## Does it work?
 
-A little, on the one large test with real people. In a hotel booking game, wording predicted what players chose slightly better than chance (AUC 0.634, where 0.5 is a coin flip).
+A little, on the one large test with real people, the hotel booking game above (AUC 0.634). Weights fitted on GPT-written conversations barely worked on the hotel choices (0.547).
 
-Adding a list of 40 persuasion techniques didn't improve that. Weights fitted on GPT-written conversations barely worked on the hotel choices (0.547).
-
-I also published a finding about personality that was wrong. The model said the same line could land 21.8 points differently depending on who read it, but those differences came from rules I had written. With the rules switched off, they disappear. [The full correction](https://moranetz.github.io/persuasion-max)
+The personality finding is withdrawn. [The full correction](https://moranetz.github.io/persuasion-max)
 
 About 78,000 of the 126,288 rows I collected are conversations written by GPT. The other 48,289 are real choices. The model was fitted on up to 5,000 rows from each. [What each result was tested on](results/README.md)
 
-## Honest Limitations
+## Limits
 
-- It hasn't been tested on real sales, so don't use it to predict whether a message will sell. A real A/B test will tell you more.
+- Don't use it to predict whether a message will sell. A real A/B test will tell you more.
 - The free mode looks for keywords, so it misses meaning that a person would catch.
-- 113 of its 302 weights are guesses.
 - The personality settings are rules written by hand.
 
 ## Cold emails
