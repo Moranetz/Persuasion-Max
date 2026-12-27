@@ -12,11 +12,11 @@ So the useful part may be the paper trail. Every weight is listed with where it 
 
 ```bash
 python analyze.py "Get Notion free"
-python analyze.py compare "Submit" "Get Notion free"
+python analyze.py compare "Buy Notion now" "Get Notion free"
 python analyze.py patterns --weak agency
 ```
 
-It scores the wording, turns that into seven judgments a reader might make (is this good for me, am I in control, how sure do they sound) and predicts a reaction from there. If it can't find enough to go on, it says "insufficient signal". The brain-circuit names in the output are labels from the model. Nobody measured a brain to get them.
+It scores the wording, turns that into seven judgments a reader might make (is this good for me, am I in control, how sure do they sound) and predicts a reaction from there. If it can't find enough to go on, it says "insufficient signal". "Get Notion free" scores 100 of 100, which says more about how easily the scale fills up than about the line. The brain-circuit names in the output are labels from the model. Nobody measured a brain to get them.
 
 ## Does it work?
 

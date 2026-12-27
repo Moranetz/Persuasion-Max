@@ -6,7 +6,7 @@ Usage:
     python analyze.py "Get Notion free"
     python analyze.py "Your copy here" --mode prompt
     python analyze.py "Your copy here" --surface operator
-    python analyze.py compare "Submit" "Get Notion free"
+    python analyze.py compare "Buy Notion now" "Get Notion free"
     python analyze.py patterns --category error
     python analyze.py patterns --weak agency
 """
@@ -85,30 +85,42 @@ def cmd_analyze(args):
 
 def cmd_compare(args):
     cascade = LimbicCascade(extraction_mode=args.mode)
+    if args.mode == "heuristic":
+        blank = [t for t in (args.text_a, args.text_b) if not has_signal(t)]
+        if blank:
+            if args.json:
+                print(json.dumps({"signal": "insufficient", "text": blank}, indent=2))
+            else:
+                print("Insufficient signal, so there is no comparison. This mode recognised nothing it could score in: " + "; ".join(f'"{t}"' for t in blank))
+            return
     comp = cascade.compare(args.text_a, args.text_b)
     if args.json:
         print(json.dumps(comp, indent=2))
     else:
         print(f"A: \"{comp['a']['text']}\"")
-        print(f"   Effectiveness: {comp['a']['effectiveness']:.0%} | Behavior: {comp['a']['behavior']}")
+        print(f"   Model score: {comp['a']['effectiveness'] * 100:.0f} of 100 | Its guess: {comp['a']['behavior'].lower()}")
         if comp["a"].get("signal_present"):
             print(f"   Signal present: {comp['a']['signal_present']}")
         if comp["a"].get("best_next_move"):
             print(f"   Best next move: {comp['a']['best_next_move']}")
         print(f"B: \"{comp['b']['text']}\"")
-        print(f"   Effectiveness: {comp['b']['effectiveness']:.0%} | Behavior: {comp['b']['behavior']}")
+        print(f"   Model score: {comp['b']['effectiveness'] * 100:.0f} of 100 | Its guess: {comp['b']['behavior'].lower()}")
         if comp["b"].get("signal_present"):
             print(f"   Signal present: {comp['b']['signal_present']}")
         if comp["b"].get("best_next_move"):
             print(f"   Best next move: {comp['b']['best_next_move']}")
-        print(f"\nWinner: {comp['winner'].upper()} (delta: {comp['delta_effectiveness']:+.0%})")
+        gap = abs(comp["delta_effectiveness"]) * 100
+        pick = "neither" if gap < 0.5 else comp["winner"].upper()
+        print(f"\nThe model prefers: {pick} (by {gap:.0f} points)")
+        print("This is a guess from fixed rules. Only a test with real readers can say which works better.")
         if comp.get("operator_delta"):
             op = comp["operator_delta"]
-            print("\nOperator Delta")
+            side = lambda k: op[k].upper()
+            print("\nDifferences")
             print(f"   Signal shift: {op['signal_shift']}")
-            print(f"   Cleaner on pressure: {op['pressure_cleaner'].upper()}")
-            print(f"   Cleaner on congruence: {op['congruence_cleaner'].upper()}")
-            print(f"   Cleaner on ambiguity: {op['ambiguity_cleaner'].upper()}")
+            print(f"   Cleaner on pressure: {side('pressure_cleaner')}")
+            print(f"   Cleaner on congruence: {side('congruence_cleaner')}")
+            print(f"   Cleaner on ambiguity: {side('ambiguity_cleaner')}")
             print(f"   Autonomy posture A: {op['autonomy_protection_upgrade']['a']}")
             print(f"   Autonomy posture B: {op['autonomy_protection_upgrade']['b']}")
 

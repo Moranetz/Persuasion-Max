@@ -28,13 +28,13 @@ def test_interpretation_is_user_only():
     assert interpretation.user_only is True
     assert interpretation.suggested_outbound_text is None
     assert interpretation.pattern_label == "ambiguity_or_non-commitment"
-    assert "non-commitment" in interpretation.clean_internal_translation
-    assert "ambiguity" in interpretation.signal_present.lower()
+    assert "maybe later" in interpretation.clean_internal_translation
+    assert "put it off" in interpretation.signal_present
     assert "narrow next-step question" in interpretation.calibrated_question_posture
     assert "make the next step smaller" in interpretation.next_move
 
 
-def test_soft_rejection_translation_does_not_pathologize():
+def test_rejection_is_described_as_a_guess():
     pred = CircuitPredictor()
     interpreter = RelationalInterpreter()
     appraisal = AppraisalScores(
@@ -47,13 +47,19 @@ def test_soft_rejection_translation_does_not_pathologize():
         temporal_proximity=0.4,
     )
     result = pred.predict(appraisal, insula_disgust_signal=0.45)
-    interpretation = interpreter.interpret("distancing text", appraisal, result.circuits, result)
+    interpretation = interpreter.interpret("a line that sounds like a cost", appraisal, result.circuits, result)
 
     assert interpretation.pattern_label == "soft_rejection_or_distancing"
     assert "does not prove" in interpretation.what_this_does_not_prove.lower()
-    assert "my value" in interpretation.what_this_does_not_prove.lower()
-    assert "distance is being created" in interpretation.distancing_read
-    assert "not cornering" in interpretation.autonomy_protection
+    assert "real readers" in interpretation.what_this_does_not_prove
+    assert "likely to leave" in interpretation.distancing_read
+    assert "without cornering" in interpretation.autonomy_protection
+
+
+def test_no_wording_about_personal_relationships():
+    source = open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "core", "relational_interpreter.py")).read().lower()
+    for phrase in ("chemistry", "my value", "my worth", "exclusivity", "closeness"):
+        assert phrase not in source, phrase
 
 
 if __name__ == "__main__":
