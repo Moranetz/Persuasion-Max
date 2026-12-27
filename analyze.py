@@ -141,11 +141,12 @@ def cmd_patterns(args):
         print(f"Total patterns: {len(lib.patterns)}")
         return
 
+    print("These are opinions, not test results. Product examples may be out of date.\n")
     for p in patterns:
         icon = "+" if p.outcome == "success" else "-"
         print(f"  [{icon}] {p.product}: {p.description}")
-        print(f"      Model label (no brain was measured): {p.circuit} | {p.circuit_detail}")
-        print(f"      Mechanism: {p.mechanism[:120]}")
+        print(f"      {p.circuit_detail}")
+        print(f"      {p.mechanism}")
         print()
 
 
