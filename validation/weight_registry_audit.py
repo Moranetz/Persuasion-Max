@@ -24,7 +24,6 @@ from core.influence_detector import (
     TECHNIQUE_COUNT_THRESHOLDS, LINGUISTIC_ANOMALY_WEIGHTS,
     SUSPICIOUS_TECHNIQUE_STACKS,
 )
-from core.stealth_optimizer import SUBREDDIT_NORMS
 
 OUTPUT_DIR = Path(__file__).parent.parent / "results"
 
